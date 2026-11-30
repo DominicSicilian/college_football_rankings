@@ -42,6 +42,11 @@ CONFERENCE_DISPLAY = {
     "conference usa": "Conference USA",
     "fbs independents": "FBS Independents",
     "independent": "FBS Independents",
+    # Independents are ranked as their own single-team conferences (keyed by
+    # school name), so fix the casing for the ones title() gets wrong.
+    "uconn": "UConn",
+    "umass": "UMass",
+    "notre dame": "Notre Dame",
     "mid-american": "Mid-American",
     "mountain west": "Mountain West",
     "pac-12": "Pac-12",

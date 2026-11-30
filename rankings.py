@@ -374,6 +374,25 @@ def get_conference_champions(year, start_week=1, end_week=56):
     return champions
 
 
+# Raw CFBD conference labels that mean "no conference" (independent).
+INDEPENDENT_KEYS = {"fbs independents", "fbs independent", "independent", "independents"}
+
+
+def effective_conference(raw_conference, team_school):
+    """Conference key used for grouping and ranking.
+
+    Independents are not a real conference: each independent team is treated as
+    its own single-team conference (keyed by school name) so it is ranked on its
+    own record. This stops Notre Dame from being dragged down by UConn, and
+    UConn from being propped up by Notre Dame. For non-independents this is just
+    the lowercased conference name, so nothing else changes.
+    """
+    c = (raw_conference or "").strip().lower()
+    if c in INDEPENDENT_KEYS:
+        return (team_school or "").strip().lower()
+    return c
+
+
 def conference_rankings(year, start_week=1, end_week=56):
     """Compute conference rankings for a given year and week range"""
     conf_objects = {}
@@ -389,7 +408,7 @@ def conference_rankings(year, start_week=1, end_week=56):
 
     for i_it, team in enumerate(teams):
         if hasattr(team, "conference"):
-            conference = team.conference.lower()
+            conference = effective_conference(team.conference, getattr(team, "school", ""))
             if conference in power5:
                 is_p5 = True
             else:
@@ -708,7 +727,7 @@ def main():
         if hasattr(team, "school") and hasattr(team, "conference"):
             # Set up name, abbreviation, conference
             team_fullname = team.school
-            conference = team.conference.lower()
+            conference = effective_conference(team.conference, team.school)
 
             if conference not in team_objects:
                 team_objects.update({conference: []})
