@@ -588,9 +588,18 @@ def render_conference_table(rows: List[Dict], conf_path: Optional[str]) -> str:
                 )
                 if meta
                 else "-",
+                # conf_index encodes the authoritative conference ranking
+                # (1 - position/num_confs), so sorting by it reproduces the
+                # cross-conf win% order used everywhere else and keeps this
+                # table consistent with the Team Strength "Conf Rank" column.
+                "conf_index": to_float(meta.get("conf_index"), -1.0) if meta else -1.0,
+                "cvc_perc": to_float(meta.get("cvc_perc"), -1.0) if meta else -1.0,
             }
         )
-    table.sort(key=lambda c: -c["avg_spi"])
+    # Rank by conference strength (cross-conf win%), NOT by average member SPI.
+    # Average SPI let a one-team conference (an independent) float to the top on
+    # a single elite team; win% keeps the ranking honest.
+    table.sort(key=lambda c: (-c["conf_index"], -c["cvc_perc"], -c["avg_spi"]))
 
     lines = [
         "| # | Conference | Teams | Avg SPI | Top-25 Teams | Best Rank | Cross-Conf W-L |",
@@ -793,7 +802,7 @@ def render_opponent_strength_table(standings: Dict[str, Dict]) -> str:
 
 
 def build_detail_sections(year: int, label: str, rows: List[Dict]) -> List[str]:
-    """SOR / Nature / opponent-strength sections; empty if support files are absent."""
+    """SOR / Nature / team-strength sections; empty if support files are absent."""
     standings = load_team_standings(label)
     margins = load_nature_margins(label)
     if not standings and not margins:
@@ -838,20 +847,20 @@ def build_detail_sections(year: int, label: str, rows: List[Dict]) -> List[str]:
 
     if standings:
         parts += [
-            "## Opponent Strength Ratings — Full FBS",
+            "## Team Strength Ratings — Full FBS",
             "",
-            "Each team's opponent-strength value, the weight SOR applies when you beat or lose"
-            " to that team. It is built **only** from conference standings — a conference"
+            "Each team's own strength value — the weight SOR then applies to whoever plays them"
+            " (as an opponent). It is built **only** from conference standings — a conference"
             " strength coefficient (how the league rates against other leagues) multiplied by a"
             " team's strength within its own conference — and is computed **independently of SPI**."
-            " Estimating opponent strength this way, rather than from the ratings themselves, is"
+            " Estimating strength this way, rather than from the ratings themselves, is"
             " what lets SPI be calculated without circular logic (no team's SPI feeds back into"
             " the strength of its opponents).",
             "",
             "`Total Team Strength = Conf Strength × Team Strength in Conf`",
             "",
             "<details>",
-            f"<summary><b>All {len(rows)} teams by opponent strength</b></summary>",
+            f"<summary><b>All {len(rows)} teams by team strength</b></summary>",
             "",
             render_opponent_strength_table(standings),
             "",
@@ -879,7 +888,7 @@ def write_rankings_md(year: int, rankings_path: str, rows: List[Dict], label: st
         "SPI blends **Nature** (how good a team looks) and **Strength of Record** (what they have",
         "actually done) into a single 0–100 index. `N_adj` and `SOR_adj` are the normalized",
         "components behind each team's SPI. Full-FBS breakdowns of each component — plus the",
-        "[opponent-strength ratings](#opponent-strength-ratings--full-fbs) that make SPI"
+        "[team-strength ratings](#team-strength-ratings--full-fbs) that make SPI"
         " non-circular — are below the main board.",
         "",
         "## Top 25",

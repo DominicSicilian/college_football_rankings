@@ -515,9 +515,16 @@ def total_conference_rankings(today_year, start_week=1, end_week=56):
     myconfs = []
     [myconfs.append(combined_conf_objects[conference]) for conference in TY_confs]
 
+    # Rank conferences purely by cross-conference performance (win %, then raw
+    # wins/losses). The old leading key ("p5", True) hard-pinned every Power
+    # conference above every non-Power one regardless of actual results. Now
+    # that each FBS independent is its own single-team conference, that gate
+    # wrongly buried merit cases like Notre Dame (11-1 cross-conf) below the P4,
+    # and it forms conf_index -> overall_index -> SOR, so it skewed opponent
+    # strength too. Dropped so conference strength tracks who actually won.
     sorted_confs = multisort(
         myconfs,
-        (("p5", True), ("cvc_perc", True), ("cvc_wins", True), ("cvc_losses", False)),
+        (("cvc_perc", True), ("cvc_wins", True), ("cvc_losses", False)),
     )
 
     return sorted_confs
