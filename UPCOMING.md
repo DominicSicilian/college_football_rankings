@@ -1,6 +1,6 @@
 # 2026 Upcoming Game Predictions
 
-> Auto-generated 2026-11-30 16:17 UTC from the newest prediction export.
+> Auto-generated 2026-12-01 15:37 UTC from the newest prediction export.
 > Do not edit by hand — run `python generate_markdown_reports.py` instead.
 
 **Week 14** &nbsp;•&nbsp; 10 games &nbsp;•&nbsp; [Latest Rankings →](RANKINGS.md) &nbsp;•&nbsp; [Full-Season Predictions →](PREDICTIONS.md) &nbsp;•&nbsp; [Model Performance →](PERFORMANCE.md) &nbsp;•&nbsp; [Back to README →](README.md)
@@ -10,16 +10,16 @@ Ranks are current SPI ranks. Win probabilities are capped at 0.1–99.9%.
 
 | Date | Matchup | Site | Prediction | Win Prob |
 |:---|:---|:---:|:---|---:|
-| Dec 04 | #64 Jacksonville State @ #24 Liberty · _Conference USA Championship_ | @ | **Liberty** | 91.9% |
-| Dec 05 | #32 Louisiana Tech @ #47 Georgia Southern · _Sun Belt Championship_ | @ | **Louisiana Tech** | 62.0% |
-| Dec 05 | #109 San Diego State @ #26 Boise State · _Pac-12 Championship_ | @ | **Boise State** | 98.7% |
-| Dec 05 | #8 Texas Tech vs #2 Utah · _Edward Jones Big 12 Championship_ | N | **Utah** | 79.8% |
-| Dec 05 | #34 North Dakota State @ #18 New Mexico · _Mountain West Championship_ | @ | **New Mexico** | 81.7% |
-| Dec 05 | #42 Toledo vs #71 Buffalo · _MAC Championship_ | N | **Toledo** | 77.4% |
-| Dec 05 | #5 Wake Forest vs #3 Miami · _ACC Championship_ | N | **Miami** | 58.5% |
-| Dec 05 | #6 Texas vs #1 Georgia · _SEC Championship_ | N | **Georgia** | 75.7% |
-| Dec 06 | #40 North Texas @ #27 UTSA · _American Championship_ | @ | **UTSA** | 72.5% |
-| Dec 06 | #9 Indiana vs #20 UCLA · _Big Ten Championship_ | N | **Indiana** | 66.0% |
+| Dec 04 | #60 Jacksonville State @ #24 Liberty · _Conference USA Championship_ | @ | **Liberty** | 92.6% |
+| Dec 05 | #32 Louisiana Tech @ #46 Georgia Southern · _Sun Belt Championship_ | @ | **Louisiana Tech** | 64.6% |
+| Dec 05 | #107 San Diego State @ #27 Boise State · _Pac-12 Championship_ | @ | **Boise State** | 99.0% |
+| Dec 05 | #8 Texas Tech vs #3 Utah · _Edward Jones Big 12 Championship_ | N | **Utah** | 80.9% |
+| Dec 05 | #33 North Dakota State @ #17 New Mexico · _Mountain West Championship_ | @ | **New Mexico** | 82.3% |
+| Dec 05 | #42 Toledo vs #66 Buffalo · _MAC Championship_ | N | **Toledo** | 78.8% |
+| Dec 05 | #5 Wake Forest vs #2 Miami · _ACC Championship_ | N | **Miami** | 63.9% |
+| Dec 05 | #6 Texas vs #1 Georgia · _SEC Championship_ | N | **Georgia** | 76.2% |
+| Dec 06 | #39 North Texas @ #25 UTSA · _American Championship_ | @ | **UTSA** | 75.8% |
+| Dec 06 | #11 Indiana vs #22 UCLA · _Big Ten Championship_ | N | **Indiana** | 66.1% |
 
 ---
 
@@ -29,7 +29,7 @@ Ranks are current SPI ranks. Win probabilities are capped at 0.1–99.9%.
 | Week previewed | 14 |
 | Games | 10 |
 | Source | `data_exports/predictions/upcoming_spi_predictions_2026_all_pending.csv` |
-| Generated | 2026-11-30 16:17 UTC |
+| Generated | 2026-12-01 15:37 UTC |
 
 Regenerate with:
 
