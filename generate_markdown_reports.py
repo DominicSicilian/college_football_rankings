@@ -28,6 +28,7 @@ PREDICTIONS_DIR = os.path.join(DATA_EXPORTS_DIR, "predictions")
 RANKINGS_MD = os.path.join(BASE_DIR, "RANKINGS.md")
 PREDICTIONS_MD = os.path.join(BASE_DIR, "PREDICTIONS.md")
 UPCOMING_MD = os.path.join(BASE_DIR, "UPCOMING.md")
+PLAYOFF_MD = os.path.join(BASE_DIR, "PLAYOFF_PICTURE.md")
 README_MD = os.path.join(BASE_DIR, "README.md")
 
 README_TOP25_START = "<!-- BEGIN:TOP25 -->"
@@ -653,6 +654,8 @@ def load_team_standings(label: str) -> Dict[str, Dict]:
             "overall_index": to_float(r.get("overall_index"), 0.0),
             "standing_index": to_float(r.get("standing_index"), 0.0),
             "conf_index": to_float(r.get("conf_index"), 0.0),
+            "conf_wins": to_int(r.get("conf_wins"), 0),
+            "conf_losses": to_int(r.get("conf_losses"), 0),
         }
     return out
 
@@ -882,7 +885,8 @@ def write_rankings_md(year: int, rankings_path: str, rows: List[Dict], label: st
         "> Do not edit by hand — run `python generate_markdown_reports.py` instead.",
         "",
         f"**Release:** {title} &nbsp;•&nbsp; **Teams ranked:** {len(rows)} &nbsp;•&nbsp; "
-        f"[Season Predictions →](PREDICTIONS.md) &nbsp;•&nbsp; [Back to README →](README.md)",
+        f"[Season Predictions →](PREDICTIONS.md) &nbsp;•&nbsp; [Playoff Picture →](PLAYOFF_PICTURE.md)"
+        f" &nbsp;•&nbsp; [Back to README →](README.md)",
         "",
     ] + gate_banner(gate, year) + [
         "SPI blends **Nature** (how good a team looks) and **Strength of Record** (what they have",
@@ -1280,6 +1284,311 @@ def update_readme(year: int, rows: List[Dict], label: str, gate: Dict) -> bool:
     return True
 
 
+# ----------------------------------------------------------------------------
+# Playoff picture — projected 12-team CFP field
+# ----------------------------------------------------------------------------
+
+# The FBS leagues outside the Power Four. The highest-ranked projected champion
+# among these earns the fifth conference-champion automatic bid.
+GROUP_OF_SIX = [
+    "american athletic",
+    "conference usa",
+    "mid-american",
+    "mountain west",
+    "pac-12",
+    "sun belt",
+]
+
+
+def project_conference_champions(rows: List[Dict], standings: Dict[str, Dict]) -> Dict[str, Dict]:
+    """Project each real conference's champion from the current board.
+
+    The title-game participants are a conference's top two teams in the
+    standings (the model's own within-conference order, via standing_index).
+    The projected champion is whichever of the two is ranked higher in SPI —
+    i.e. "once the title games are set, project the higher-ranked team to win."
+    Before a title game exists this still resolves to the standings leader.
+    Singleton 'conferences' (FBS independents such as Notre Dame) have no title
+    game and are skipped here.
+    """
+    rank_of = {r["team"]: r["rank"] for r in rows}
+    by_conf: Dict[str, List[str]] = {}
+    for team, info in standings.items():
+        by_conf.setdefault(info["conference"], []).append(team)
+
+    champions: Dict[str, Dict] = {}
+    for conf, teams in by_conf.items():
+        if len(teams) < 2:
+            continue
+        ordered = sorted(teams, key=lambda t: -standings[t]["standing_index"])
+        s1, s2 = ordered[0], ordered[1]
+        champ = min((s1, s2), key=lambda t: rank_of.get(t, 9999))
+        runner = s2 if champ == s1 else s1
+        champions[conf] = {"champ": champ, "runner_up": runner, "seed1": s1, "seed2": s2}
+    return champions
+
+
+def build_playoff_field(rows: List[Dict], champions: Dict[str, Dict]) -> Dict:
+    """Assemble the projected 12-team field and seeding.
+
+    - Each Power-Four champion gets an automatic bid.
+    - The highest-ranked Group-of-Six champion gets the fifth auto-bid.
+    - Notre Dame gets an auto-bid whenever it sits in the top 12.
+    - Remaining slots go to the highest-ranked teams left (at-large).
+    - All twelve are seeded straight by SPI ranking; seeds 1-4 get a bye. A
+      champion ranked outside the natural top 12 (typically the G6 champ) is
+      still guaranteed in and takes the lowest available seed.
+    """
+    rank_of = {r["team"]: r["rank"] for r in rows}
+    champ_by_conf = {c: d["champ"] for c, d in champions.items()}
+
+    p4_champs = [champ_by_conf[c] for c in POWER_CONFERENCES if c in champ_by_conf]
+    g6_entries = sorted(
+        (champ_by_conf[c] for c in GROUP_OF_SIX if c in champ_by_conf),
+        key=lambda t: rank_of.get(t, 9999),
+    )
+    top_g6 = g6_entries[0] if g6_entries else None
+
+    autobids: List[str] = []
+    for t in p4_champs + ([top_g6] if top_g6 else []):
+        if t not in autobids:
+            autobids.append(t)
+
+    nd_in = rank_of.get("Notre Dame", 9999) <= 12
+    guaranteed = list(autobids)
+    if nd_in and "Notre Dame" not in guaranteed:
+        guaranteed.append("Notre Dame")
+
+    ordered_teams = [r["team"] for r in sorted(rows, key=lambda r: r["rank"])]
+    field = list(guaranteed)
+    for team in ordered_teams:
+        if len(field) >= 12:
+            break
+        if team not in field:
+            field.append(team)
+    field = field[:12]
+
+    seeded = sorted(field, key=lambda t: rank_of.get(t, 9999))
+    seeds = {i + 1: t for i, t in enumerate(seeded)}
+    in_field = set(seeded)
+    first_out = [t for t in ordered_teams if t not in in_field][:5]
+
+    # Which conference each in-field champion won (for bid labels).
+    won_conf = {}
+    for conf, team in champ_by_conf.items():
+        won_conf.setdefault(team, conf)
+
+    p4_set = set(p4_champs)
+    bid_type: Dict[str, str] = {}
+    for t in seeded:
+        if t in p4_set:
+            bid_type[t] = f"{conference_label(won_conf.get(t, ''))} champ"
+        elif top_g6 and t == top_g6:
+            bid_type[t] = f"{conference_label(won_conf.get(t, ''))} champ · G6 auto"
+        elif t == "Notre Dame" and nd_in:
+            bid_type[t] = "at-large (indep. top-12 auto)"
+        else:
+            bid_type[t] = "at-large"
+
+    return {
+        "seeds": seeds,
+        "bid_type": bid_type,
+        "autobids": autobids,
+        "top_g6": top_g6,
+        "nd_in": nd_in,
+        "first_out": first_out,
+        "champ_by_conf": champ_by_conf,
+    }
+
+
+def render_playoff_bracket(seeds: Dict[int, str]) -> str:
+    """A text bracket laid out exactly like the 12-team CFP: seeds 1-4 on byes
+    into the quarterfinals, seeds 5-12 in the first round at the higher seed's
+    home. QF1(1 vs 8/9)+QF4(4 vs 5/12) feed SF1; QF2(2 vs 7/10)+QF3(3 vs 6/11)
+    feed SF2."""
+
+    def tag(n: int) -> str:
+        return f"({n}) {seeds.get(n, 'TBD')}"
+
+    lines = [
+        "```text",
+        "        QUARTERFINALS                 SEMIFINALS            FINAL",
+        "",
+        f"  {tag(1):<20}─────────┐",
+        "                                ├── SF1 ──┐",
+        f"  {tag(4):<20}─────────┘          │",
+        "                                           ├── CFP TITLE",
+        f"  {tag(2):<20}─────────┐          │",
+        "                                ├── SF2 ──┘",
+        f"  {tag(3):<20}─────────┘",
+        "",
+        "  FIRST ROUND (higher seed hosts)   →   winner advances to face",
+        f"    ({8}) {seeds.get(8,'TBD'):<16} vs ({9}) {seeds.get(9,'TBD'):<16} →  (1) {seeds.get(1,'TBD')}",
+        f"    ({5}) {seeds.get(5,'TBD'):<16} vs ({12}) {seeds.get(12,'TBD'):<15} →  (4) {seeds.get(4,'TBD')}",
+        f"    ({7}) {seeds.get(7,'TBD'):<16} vs ({10}) {seeds.get(10,'TBD'):<15} →  (2) {seeds.get(2,'TBD')}",
+        f"    ({6}) {seeds.get(6,'TBD'):<16} vs ({11}) {seeds.get(11,'TBD'):<15} →  (3) {seeds.get(3,'TBD')}",
+        "```",
+    ]
+    return "\n".join(lines)
+
+
+def write_playoff_picture_md(
+    year: int, rows: List[Dict], label: str, standings: Dict[str, Dict]
+) -> Optional[str]:
+    """Write PLAYOFF_PICTURE.md: the projected 12-team CFP field + bracket."""
+    if not standings:
+        return None
+
+    rank_of = {r["team"]: r["rank"] for r in rows}
+    rec_of = {r["team"]: f"{r['wins']}-{r['losses']}" for r in rows}
+    spi_of = {r["team"]: r["spi"] for r in rows}
+
+    champions = project_conference_champions(rows, standings)
+    field = build_playoff_field(rows, champions)
+    seeds = field["seeds"]
+    bid_type = field["bid_type"]
+
+    bye_names = " · ".join(f"**({n}) {seeds[n]}**" for n in (1, 2, 3, 4) if n in seeds)
+
+    parts = [
+        f"# {year} College Football Playoff Picture — {release_title(label, year)}",
+        "",
+        f"> Auto-generated {generated_stamp()} from the current SPI board "
+        f"(`{os.path.basename(latest_rankings_file(year) or '')}`).",
+        "> Do not edit by hand — run `python generate_markdown_reports.py` instead.",
+        "",
+        "Projected 12-team College Football Playoff field, built straight off the current"
+        " SPI rankings. This is a *projection from the model*, not an official CFP"
+        " Selection Committee bracket.",
+        "",
+        f"[Rankings →](RANKINGS.md) &nbsp;•&nbsp; [This week's games →](UPCOMING.md)"
+        f" &nbsp;•&nbsp; [Back to README →](README.md)",
+        "",
+        "## Projected Field",
+        "",
+        f"**First-round byes:** {bye_names}",
+        "",
+        "| Seed | Team | SPI Rk | Record | SPI | How they're in |",
+        "|---:|:---|---:|:---:|---:|:---|",
+    ]
+    for n in range(1, 13):
+        if n not in seeds:
+            continue
+        t = seeds[n]
+        bye = " 🅱️" if n <= 4 else ""
+        parts.append(
+            "| {seed}{bye} | {team} | {rk} | {rec} | {spi:.2f} | {bid} |".format(
+                seed=n,
+                bye=bye,
+                team=md_escape(t),
+                rk=rank_of.get(t, "—"),
+                rec=rec_of.get(t, "—"),
+                spi=spi_of.get(t, 0.0),
+                bid=bid_type.get(t, "at-large"),
+            )
+        )
+    parts.append("")
+    parts.append("🅱️ = first-round bye (top 4 seeds)")
+    parts += [
+        "",
+        "## Bracket",
+        "",
+        "Seeds 1-4 are byed into the quarterfinals. Seeds 5-12 meet in the first"
+        " round at the higher seed's home site.",
+        "",
+        render_playoff_bracket(seeds),
+    ]
+
+    # Projected conference champions
+    parts += [
+        "",
+        "## Projected Conference Champions",
+        "",
+        "Each conference's title game is taken as its top two teams in the"
+        " standings; the higher-ranked (SPI) of the two is projected to win.",
+        "",
+        "| Conference | Projected Champion | Projected Runner-up | Title-game seeds (standings top 2) |",
+        "|:---|:---|:---|:---|",
+    ]
+    # Order: P4 first (by champ rank), then G6 (by champ rank).
+    def conf_sort(item):
+        conf, d = item
+        return (conf not in POWER_CONFERENCES, rank_of.get(d["champ"], 9999))
+
+    for conf, d in sorted(champions.items(), key=conf_sort):
+        champ, runner = d["champ"], d["runner_up"]
+        s1, s2 = d["seed1"], d["seed2"]
+        parts.append(
+            "| {conf} | {champ} (#{crk}) | {runner} (#{rrk}) | #{crk1} {t1} vs #{crk2} {t2} |".format(
+                conf=md_escape(conference_label(conf)),
+                champ=md_escape(champ),
+                crk=rank_of.get(champ, "—"),
+                runner=md_escape(runner),
+                rrk=rank_of.get(runner, "—"),
+                t1=md_escape(s1),
+                crk1=rank_of.get(s1, "—"),
+                t2=md_escape(s2),
+                crk2=rank_of.get(s2, "—"),
+            )
+        )
+
+    # Auto-bid summary + bubble
+    top_g6 = field["top_g6"]
+    p4_bits = [
+        f"{seeds_team} ({conference_label(c)})"
+        for c in POWER_CONFERENCES
+        if (seeds_team := field["champ_by_conf"].get(c))
+    ]
+    first_out = field["first_out"]
+    parts += [
+        "",
+        "## Automatic Bids",
+        "",
+        f"- **Power Four champions:** {', '.join(p4_bits) if p4_bits else '—'}",
+        (
+            f"- **Group of Six auto-bid:** {top_g6} (#{rank_of.get(top_g6, '—')}) —"
+            " the highest-ranked projected Group-of-Six champion."
+            if top_g6
+            else "- **Group of Six auto-bid:** —"
+        ),
+        (
+            f"- **Notre Dame:** in at #{rank_of.get('Notre Dame', '—')} — an independent,"
+            " awarded an auto-bid whenever it lands in the top 12."
+            if field["nd_in"]
+            else "- **Notre Dame:** not in the top 12, so no independent auto-bid."
+        ),
+        "",
+        "## First Four Out",
+        "",
+        (
+            " · ".join(f"{t} (#{rank_of.get(t, '—')})" for t in first_out)
+            if first_out
+            else "—"
+        ),
+        "",
+        "## How this projection works",
+        "",
+        "1. **Conference champions.** Each conference's title-game is its top two"
+        " teams in the standings; the higher-ranked (SPI) team is projected to win."
+        " Before title games are set this is just the standings leader.",
+        "2. **Automatic bids (5).** The four Power-Four champions, plus the"
+        " highest-ranked Group-of-Six champion.",
+        "3. **Notre Dame.** As an independent it has no conference to win, but it"
+        " takes a bid whenever it is ranked in the top 12.",
+        "4. **At-large.** The remaining spots go to the highest-ranked teams left.",
+        "5. **Seeding.** All twelve are seeded straight by SPI ranking (no special"
+        " seeding for champions), and the top four seeds receive a first-round bye."
+        " A champion ranked outside the top 12 is still guaranteed in and takes the"
+        " lowest seed, bumping the last at-large.",
+        "",
+    ]
+
+    content = "\n".join(parts).rstrip() + "\n"
+    with open(PLAYOFF_MD, "w", encoding="utf-8") as fh:
+        fh.write(content)
+    return PLAYOFF_MD
+
+
 def main() -> None:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--year", type=int, default=dt.date.today().year)
@@ -1319,6 +1628,9 @@ def main() -> None:
     write_predictions_md(args.year, rows, schedules, sources, label)
     pending, pending_path = load_pending_games(args.year)
     upcoming_target = write_upcoming_md(args.year, rows, pending, pending_path)
+    playoff_target = write_playoff_picture_md(
+        args.year, rows, label, load_team_standings(label)
+    )
     readme_updated = update_readme(args.year, rows, label, gate)
 
     print(f"Season:           {args.year} ({release_title(label, args.year)})")
@@ -1336,6 +1648,10 @@ def main() -> None:
     print(f"Wrote:            {os.path.relpath(PREDICTIONS_MD, BASE_DIR)}")
     print(f"Wrote:            {os.path.relpath(UPCOMING_MD, BASE_DIR)} "
           f"(week {upcoming_target if upcoming_target is not None else 'n/a'})")
+    if playoff_target:
+        print(f"Wrote:            {os.path.relpath(PLAYOFF_MD, BASE_DIR)}")
+    else:
+        print("Playoff picture:  skipped — no team_standings export for this release")
     print(f"README Top 25:    {'updated' if readme_updated else 'markers not found — skipped'}")
 
 

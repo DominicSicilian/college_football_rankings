@@ -8,6 +8,7 @@ End-to-end college football rankings and prediction workflow using SPI, Nature, 
 |:---|:---|
 | **[🗓️ This Week's Picks →](UPCOMING.md)** | Every game on the upcoming week's slate with the model's pick and win probability |
 | **[📈 Latest Rankings →](RANKINGS.md)** | Current SPI Top 25, the full FBS board, and conference strength |
+| **[🏆 Playoff Picture →](PLAYOFF_PICTURE.md)** | Projected 12-team CFP field, seeding and bracket from the current board |
 | **[🔮 Season Predictions →](PREDICTIONS.md)** | Every team's full-season schedule with win probabilities and projected records |
 | **[🎯 Model Performance →](PERFORMANCE.md)** | Accuracy by season, segment, week and confidence band, plus the full prediction log |
 

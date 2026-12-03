@@ -140,7 +140,7 @@ log "Committing"
 # opponent-strength detail tables in RANKINGS.md read team_standings_* and
 # nature_stats_*, so those are committed too. Remaining intermediates
 # (sor_stats_*, teams_*) are regenerated on every run and stay out of git.
-git add -A UPCOMING.md RANKINGS.md PREDICTIONS.md PERFORMANCE.md README.md docs published_rankings
+git add -A UPCOMING.md RANKINGS.md PREDICTIONS.md PLAYOFF_PICTURE.md PERFORMANCE.md README.md docs published_rankings
 shopt -s nullglob
 git add -A data_exports/spi_rankings_*.csv \
            data_exports/conference_rankings_*.csv \
