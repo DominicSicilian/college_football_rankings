@@ -1,6 +1,6 @@
 # 2026 Upcoming Game Predictions
 
-> Auto-generated 2026-12-03 23:36 UTC from the newest prediction export.
+> Auto-generated 2026-12-04 00:07 UTC from the newest prediction export.
 > Do not edit by hand — run `python generate_markdown_reports.py` instead.
 
 **Week 14** &nbsp;•&nbsp; 10 games &nbsp;•&nbsp; [Latest Rankings →](RANKINGS.md) &nbsp;•&nbsp; [Full-Season Predictions →](PREDICTIONS.md) &nbsp;•&nbsp; [Model Performance →](PERFORMANCE.md) &nbsp;•&nbsp; [Back to README →](README.md)
@@ -29,7 +29,7 @@ Ranks are current SPI ranks. Win probabilities are capped at 0.1–99.9%.
 | Week previewed | 14 |
 | Games | 10 |
 | Source | `data_exports/predictions/upcoming_spi_predictions_2026_all_pending.csv` |
-| Generated | 2026-12-03 23:36 UTC |
+| Generated | 2026-12-04 00:07 UTC |
 
 Regenerate with:
 

@@ -1,6 +1,6 @@
 # 2026 SPI Rankings — Week 13
 
-> Auto-generated 2026-12-03 23:36 UTC from `data_exports/spi_rankings_2026_w13.csv`.
+> Auto-generated 2026-12-04 00:07 UTC from `data_exports/spi_rankings_2026_w13.csv`.
 > Do not edit by hand — run `python generate_markdown_reports.py` instead.
 
 **Release:** Week 13 &nbsp;•&nbsp; **Teams ranked:** 138 &nbsp;•&nbsp; [Season Predictions →](PREDICTIONS.md) &nbsp;•&nbsp; [Playoff Picture →](PLAYOFF_PICTURE.md) &nbsp;•&nbsp; [Back to README →](README.md)
@@ -673,7 +673,7 @@ Each team's own strength value — the weight SOR then applies to whoever plays 
 | In-season gate | passed (90% threshold) |
 | Source file | `data_exports/spi_rankings_2026_w13.csv` |
 | Conference file | `data_exports/conference_rankings_2026_w13.csv` |
-| Generated | 2026-12-03 23:36 UTC |
+| Generated | 2026-12-04 00:07 UTC |
 
 Regenerate with:
 

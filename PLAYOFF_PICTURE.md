@@ -1,6 +1,6 @@
 # 2026 College Football Playoff Picture — Week 13
 
-> Auto-generated 2026-12-03 23:36 UTC from the current SPI board (`spi_rankings_2026_w13.csv`).
+> Auto-generated 2026-12-04 00:07 UTC from the current SPI board (`spi_rankings_2026_w13.csv`).
 > Do not edit by hand — run `python generate_markdown_reports.py` instead.
 
 Projected 12-team College Football Playoff field, built straight off the current SPI rankings. This is a *projection from the model*, not an official CFP Selection Committee bracket.
@@ -52,20 +52,20 @@ Seeds 1-4 are byed into the quarterfinals. Seeds 5-12 meet in the first round at
 
 ## Projected Conference Champions
 
-Each conference's title game is taken as its top two teams in the standings; the higher-ranked (SPI) of the two is projected to win.
+Title games that are set use the actual scheduled matchup; the higher-ranked (SPI) team is projected to win. Where a title game is not yet set, the conference's top two in the standings are used.
 
-| Conference | Projected Champion | Projected Runner-up | Title-game seeds (standings top 2) |
-|:---|:---|:---|:---|
-| SEC | Georgia (#1) | Tennessee (#10) | #1 Georgia vs #10 Tennessee |
-| ACC | Miami (#2) | Wake Forest (#5) | #2 Miami vs #5 Wake Forest |
-| Big 12 | Utah (#3) | Texas Tech (#8) | #3 Utah vs #8 Texas Tech |
-| Big Ten | Indiana (#11) | Iowa (#12) | #11 Indiana vs #12 Iowa |
-| Mountain West | New Mexico (#17) | North Dakota State (#33) | #17 New Mexico vs #33 North Dakota State |
-| Conference USA | Liberty (#24) | Jacksonville State (#60) | #24 Liberty vs #60 Jacksonville State |
-| American | UTSA (#25) | North Texas (#39) | #25 UTSA vs #39 North Texas |
-| Pac-12 | Boise State (#27) | Oregon State (#59) | #27 Boise State vs #59 Oregon State |
-| Sun Belt | Louisiana Tech (#32) | Georgia Southern (#46) | #32 Louisiana Tech vs #46 Georgia Southern |
-| Mid-American | Toledo (#42) | Buffalo (#66) | #42 Toledo vs #66 Buffalo |
+| Conference | Projected Champion | Title Game (projected winner first) | Set? |
+|:---|:---|:---|:---:|
+| SEC | Georgia (#1) | #1 Georgia over #6 Texas | ✅ |
+| ACC | Miami (#2) | #2 Miami over #5 Wake Forest | ✅ |
+| Big 12 | Utah (#3) | #3 Utah over #8 Texas Tech | ✅ |
+| Big Ten | Indiana (#11) | #11 Indiana over #22 UCLA | ✅ |
+| Mountain West | New Mexico (#17) | #17 New Mexico over #33 North Dakota State | ✅ |
+| Conference USA | Liberty (#24) | #24 Liberty over #60 Jacksonville State | ✅ |
+| American | UTSA (#25) | #25 UTSA over #39 North Texas | ✅ |
+| Pac-12 | Boise State (#27) | #27 Boise State over #107 San Diego State | ✅ |
+| Sun Belt | Louisiana Tech (#32) | #32 Louisiana Tech over #46 Georgia Southern | ✅ |
+| Mid-American | Toledo (#42) | #42 Toledo over #66 Buffalo | ✅ |
 
 ## Automatic Bids
 
@@ -79,7 +79,7 @@ Iowa (#12) · Ohio State (#13) · Ole Miss (#14) · USC (#15) · Houston (#16)
 
 ## How this projection works
 
-1. **Conference champions.** Each conference's title-game is its top two teams in the standings; the higher-ranked (SPI) team is projected to win. Before title games are set this is just the standings leader.
+1. **Conference champions.** Once a title game is set, the actual scheduled matchup is used and the higher-ranked (SPI) team is projected to win. Before it is set, the conference's top two in the standings are used instead.
 2. **Automatic bids (5).** The four Power-Four champions, plus the highest-ranked Group-of-Six champion.
 3. **Notre Dame.** As an independent it has no conference to win, but it takes a bid whenever it is ranked in the top 12.
 4. **At-large.** The remaining spots go to the highest-ranked teams left.
