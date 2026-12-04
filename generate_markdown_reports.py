@@ -1300,31 +1300,62 @@ GROUP_OF_SIX = [
 ]
 
 
-def project_conference_champions(rows: List[Dict], standings: Dict[str, Dict]) -> Dict[str, Dict]:
-    """Project each real conference's champion from the current board.
+def project_conference_champions(
+    rows: List[Dict], standings: Dict[str, Dict], pending: Optional[List[Dict]] = None
+) -> Dict[str, Dict]:
+    """Project each conference's champion.
 
-    The title-game participants are a conference's top two teams in the
-    standings (the model's own within-conference order, via standing_index).
-    The projected champion is whichever of the two is ranked higher in SPI —
-    i.e. "once the title games are set, project the higher-ranked team to win."
-    Before a title game exists this still resolves to the standings leader.
-    Singleton 'conferences' (FBS independents such as Notre Dame) have no title
-    game and are skipped here.
+    Once a conference's title game is set, use the *actual* scheduled matchup
+    (from the pending-games export, whose ``notes`` read ``"... Championship"``)
+    and project the higher-ranked (SPI) participant to win. For any conference
+    whose title game is not yet scheduled, fall back to its top two teams in the
+    standings. The game's conference is resolved from the participants' own
+    standings entry, so sponsor names in the note (e.g. "Edward Jones Big 12
+    Championship") don't matter. Singleton 'conferences' (FBS independents such
+    as Notre Dame) have no title game and are skipped.
     """
     rank_of = {r["team"]: r["rank"] for r in rows}
+
+    def higher(a: str, b: str) -> str:
+        return a if rank_of.get(a, 9999) <= rank_of.get(b, 9999) else b
+
+    champions: Dict[str, Dict] = {}
+
+    # 1) Actual, scheduled title games take precedence.
+    for g in pending or []:
+        if not g.get("notes", "").strip().lower().endswith("championship"):
+            continue
+        home, away = g.get("home_team", ""), g.get("away_team", "")
+        conf = (
+            standings.get(home, {}).get("conference")
+            or standings.get(away, {}).get("conference")
+        )
+        if not conf or home not in rank_of or away not in rank_of:
+            continue
+        champ = higher(home, away)
+        runner = away if champ == home else home
+        champions[conf] = {
+            "champ": champ,
+            "runner_up": runner,
+            "from_schedule": True,
+        }
+
+    # 2) Fall back to the standings' top two where no title game is scheduled.
     by_conf: Dict[str, List[str]] = {}
     for team, info in standings.items():
         by_conf.setdefault(info["conference"], []).append(team)
-
-    champions: Dict[str, Dict] = {}
     for conf, teams in by_conf.items():
-        if len(teams) < 2:
+        if conf in champions or len(teams) < 2:
             continue
         ordered = sorted(teams, key=lambda t: -standings[t]["standing_index"])
         s1, s2 = ordered[0], ordered[1]
-        champ = min((s1, s2), key=lambda t: rank_of.get(t, 9999))
+        champ = higher(s1, s2)
         runner = s2 if champ == s1 else s1
-        champions[conf] = {"champ": champ, "runner_up": runner, "seed1": s1, "seed2": s2}
+        champions[conf] = {
+            "champ": champ,
+            "runner_up": runner,
+            "from_schedule": False,
+        }
     return champions
 
 
@@ -1433,7 +1464,11 @@ def render_playoff_bracket(seeds: Dict[int, str]) -> str:
 
 
 def write_playoff_picture_md(
-    year: int, rows: List[Dict], label: str, standings: Dict[str, Dict]
+    year: int,
+    rows: List[Dict],
+    label: str,
+    standings: Dict[str, Dict],
+    pending: Optional[List[Dict]] = None,
 ) -> Optional[str]:
     """Write PLAYOFF_PICTURE.md: the projected 12-team CFP field + bracket."""
     if not standings:
@@ -1443,7 +1478,7 @@ def write_playoff_picture_md(
     rec_of = {r["team"]: f"{r['wins']}-{r['losses']}" for r in rows}
     spi_of = {r["team"]: r["spi"] for r in rows}
 
-    champions = project_conference_champions(rows, standings)
+    champions = project_conference_champions(rows, standings, pending)
     field = build_playoff_field(rows, champions)
     seeds = field["seeds"]
     bid_type = field["bid_type"]
@@ -1500,15 +1535,23 @@ def write_playoff_picture_md(
     ]
 
     # Projected conference champions
+    any_scheduled = any(d.get("from_schedule") for d in champions.values())
+    champ_blurb = (
+        "Title games that are set use the actual scheduled matchup; the"
+        " higher-ranked (SPI) team is projected to win. Where a title game is"
+        " not yet set, the conference's top two in the standings are used."
+        if any_scheduled
+        else "Each conference's title game is taken as its top two teams in the"
+        " standings; the higher-ranked (SPI) of the two is projected to win."
+    )
     parts += [
         "",
         "## Projected Conference Champions",
         "",
-        "Each conference's title game is taken as its top two teams in the"
-        " standings; the higher-ranked (SPI) of the two is projected to win.",
+        champ_blurb,
         "",
-        "| Conference | Projected Champion | Projected Runner-up | Title-game seeds (standings top 2) |",
-        "|:---|:---|:---|:---|",
+        "| Conference | Projected Champion | Title Game (projected winner first) | Set? |",
+        "|:---|:---|:---|:---:|",
     ]
     # Order: P4 first (by champ rank), then G6 (by champ rank).
     def conf_sort(item):
@@ -1517,18 +1560,15 @@ def write_playoff_picture_md(
 
     for conf, d in sorted(champions.items(), key=conf_sort):
         champ, runner = d["champ"], d["runner_up"]
-        s1, s2 = d["seed1"], d["seed2"]
+        set_flag = "✅" if d.get("from_schedule") else "proj."
         parts.append(
-            "| {conf} | {champ} (#{crk}) | {runner} (#{rrk}) | #{crk1} {t1} vs #{crk2} {t2} |".format(
+            "| {conf} | {champ} (#{crk}) | #{crk} {champ} over #{rrk} {runner} | {flag} |".format(
                 conf=md_escape(conference_label(conf)),
                 champ=md_escape(champ),
                 crk=rank_of.get(champ, "—"),
                 runner=md_escape(runner),
                 rrk=rank_of.get(runner, "—"),
-                t1=md_escape(s1),
-                crk1=rank_of.get(s1, "—"),
-                t2=md_escape(s2),
-                crk2=rank_of.get(s2, "—"),
+                flag=set_flag,
             )
         )
 
@@ -1568,9 +1608,10 @@ def write_playoff_picture_md(
         "",
         "## How this projection works",
         "",
-        "1. **Conference champions.** Each conference's title-game is its top two"
-        " teams in the standings; the higher-ranked (SPI) team is projected to win."
-        " Before title games are set this is just the standings leader.",
+        "1. **Conference champions.** Once a title game is set, the actual"
+        " scheduled matchup is used and the higher-ranked (SPI) team is projected"
+        " to win. Before it is set, the conference's top two in the standings are"
+        " used instead.",
         "2. **Automatic bids (5).** The four Power-Four champions, plus the"
         " highest-ranked Group-of-Six champion.",
         "3. **Notre Dame.** As an independent it has no conference to win, but it"
@@ -1629,7 +1670,7 @@ def main() -> None:
     pending, pending_path = load_pending_games(args.year)
     upcoming_target = write_upcoming_md(args.year, rows, pending, pending_path)
     playoff_target = write_playoff_picture_md(
-        args.year, rows, label, load_team_standings(label)
+        args.year, rows, label, load_team_standings(label), pending
     )
     readme_updated = update_readme(args.year, rows, label, gate)
 
