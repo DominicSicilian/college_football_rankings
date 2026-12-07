@@ -1,6 +1,6 @@
 # 2026 College Football Playoff — The CFP by Our Rankings (Week 14)
 
-> Auto-generated 2026-12-07 14:20 UTC from the current SPI board (`spi_rankings_2026_w14.csv`).
+> Auto-generated 2026-12-07 16:12 UTC from the current SPI board (`spi_rankings_2026_w14.csv`).
 > Do not edit by hand — run `python generate_markdown_reports.py` instead.
 
 The 12-team College Football Playoff field **as the SPI rankings would set it**. The conference championships have been decided, so the champions here are final; the at-large bids and all seeding then follow this model's board. In other words: the bracket the Playoff would produce if it seeded strictly by these rankings — not the official Selection Committee bracket, which may differ.
