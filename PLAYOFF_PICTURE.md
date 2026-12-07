@@ -1,6 +1,6 @@
-# 2026 College Football Playoff Picture — Week 13
+# 2026 College Football Playoff Picture — Week 14
 
-> Auto-generated 2026-12-04 00:07 UTC from the current SPI board (`spi_rankings_2026_w13.csv`).
+> Auto-generated 2026-12-07 14:18 UTC from the current SPI board (`spi_rankings_2026_w14.csv`).
 > Do not edit by hand — run `python generate_markdown_reports.py` instead.
 
 Projected 12-team College Football Playoff field, built straight off the current SPI rankings. This is a *projection from the model*, not an official CFP Selection Committee bracket.
@@ -9,22 +9,22 @@ Projected 12-team College Football Playoff field, built straight off the current
 
 ## Projected Field
 
-**First-round byes:** **(1) Georgia** · **(2) Miami** · **(3) Utah** · **(4) Notre Dame**
+**First-round byes:** **(1) Georgia** · **(2) Utah** · **(3) Wake Forest** · **(4) Notre Dame**
 
 | Seed | Team | SPI Rk | Record | SPI | How they're in |
 |---:|:---|---:|:---:|---:|:---|
-| 1 🅱️ | Georgia | 1 | 11-1 | 94.61 | SEC champ |
-| 2 🅱️ | Miami | 2 | 11-1 | 86.64 | ACC champ |
-| 3 🅱️ | Utah | 3 | 12-0 | 85.52 | Big 12 champ |
-| 4 🅱️ | Notre Dame | 4 | 11-1 | 79.37 | at-large (indep. top-12 auto) |
-| 5 | Wake Forest | 5 | 11-1 | 73.17 | at-large |
-| 6 | Texas | 6 | 10-2 | 67.17 | at-large |
-| 7 | BYU | 7 | 10-2 | 60.40 | at-large |
-| 8 | Texas Tech | 8 | 11-1 | 51.58 | at-large |
-| 9 | Alabama | 9 | 9-3 | 41.75 | at-large |
-| 10 | Tennessee | 10 | 10-2 | 41.01 | at-large |
-| 11 | Indiana | 11 | 10-2 | 37.92 | Big Ten champ |
-| 12 | New Mexico | 17 | 10-2 | 29.91 | Mountain West champ · G6 auto |
+| 1 🅱️ | Georgia | 1 | 12-1 | 96.89 | SEC champ |
+| 2 🅱️ | Utah | 2 | 13-0 | 85.90 | Big 12 champ |
+| 3 🅱️ | Wake Forest | 3 | 12-1 | 74.01 | ACC champ |
+| 4 🅱️ | Notre Dame | 4 | 11-1 | 71.87 | at-large (indep. top-12 auto) |
+| 5 | Miami | 5 | 11-2 | 71.24 | at-large |
+| 6 | Texas | 6 | 10-3 | 52.89 | at-large |
+| 7 | BYU | 7 | 10-2 | 52.34 | at-large |
+| 8 | Indiana | 8 | 11-2 | 42.45 | Big Ten champ |
+| 9 | Texas Tech | 9 | 11-2 | 38.18 | at-large |
+| 10 | Alabama | 10 | 9-3 | 37.18 | at-large |
+| 11 | Tennessee | 11 | 10-2 | 35.66 | at-large |
+| 12 | New Mexico | 14 | 11-2 | 31.94 | Mountain West champ · G6 auto |
 
 🅱️ = first-round bye (top 4 seeds)
 
@@ -39,43 +39,43 @@ Seeds 1-4 are byed into the quarterfinals. Seeds 5-12 meet in the first round at
                                 ├── SF1 ──┐
   (4) Notre Dame      ─────────┘          │
                                            ├── CFP TITLE
-  (2) Miami           ─────────┐          │
+  (2) Utah            ─────────┐          │
                                 ├── SF2 ──┘
-  (3) Utah            ─────────┘
+  (3) Wake Forest     ─────────┘
 
   FIRST ROUND (higher seed hosts)   →   winner advances to face
-    (8) Texas Tech       vs (9) Alabama          →  (1) Georgia
-    (5) Wake Forest      vs (12) New Mexico      →  (4) Notre Dame
-    (7) BYU              vs (10) Tennessee       →  (2) Miami
-    (6) Texas            vs (11) Indiana         →  (3) Utah
+    (8) Indiana          vs (9) Texas Tech       →  (1) Georgia
+    (5) Miami            vs (12) New Mexico      →  (4) Notre Dame
+    (7) BYU              vs (10) Alabama         →  (2) Utah
+    (6) Texas            vs (11) Tennessee       →  (3) Wake Forest
 ```
 
 ## Projected Conference Champions
 
-Title games that are set use the actual scheduled matchup; the higher-ranked (SPI) team is projected to win. Where a title game is not yet set, the conference's top two in the standings are used.
+Each conference's title game is taken as its top two teams in the standings; the higher-ranked (SPI) of the two is projected to win.
 
 | Conference | Projected Champion | Title Game (projected winner first) | Set? |
 |:---|:---|:---|:---:|
-| SEC | Georgia (#1) | #1 Georgia over #6 Texas | ✅ |
-| ACC | Miami (#2) | #2 Miami over #5 Wake Forest | ✅ |
-| Big 12 | Utah (#3) | #3 Utah over #8 Texas Tech | ✅ |
-| Big Ten | Indiana (#11) | #11 Indiana over #22 UCLA | ✅ |
-| Mountain West | New Mexico (#17) | #17 New Mexico over #33 North Dakota State | ✅ |
-| Conference USA | Liberty (#24) | #24 Liberty over #60 Jacksonville State | ✅ |
-| American | UTSA (#25) | #25 UTSA over #39 North Texas | ✅ |
-| Pac-12 | Boise State (#27) | #27 Boise State over #107 San Diego State | ✅ |
-| Sun Belt | Louisiana Tech (#32) | #32 Louisiana Tech over #46 Georgia Southern | ✅ |
-| Mid-American | Toledo (#42) | #42 Toledo over #66 Buffalo | ✅ |
+| SEC | Georgia (#1) | #1 Georgia over #11 Tennessee | proj. |
+| Big 12 | Utah (#2) | #2 Utah over #9 Texas Tech | proj. |
+| ACC | Wake Forest (#3) | #3 Wake Forest over #5 Miami | proj. |
+| Big Ten | Indiana (#8) | #8 Indiana over #13 Iowa | proj. |
+| Mountain West | New Mexico (#14) | #14 New Mexico over #40 North Dakota State | proj. |
+| American | UTSA (#23) | #23 UTSA over #49 North Texas | proj. |
+| Pac-12 | Boise State (#26) | #26 Boise State over #55 Oregon State | proj. |
+| Conference USA | Liberty (#31) | #31 Liberty over #59 Jacksonville State | proj. |
+| Mid-American | Toledo (#37) | #37 Toledo over #79 Buffalo | proj. |
+| Sun Belt | Georgia Southern (#39) | #39 Georgia Southern over #41 Louisiana Tech | proj. |
 
 ## Automatic Bids
 
-- **Power Four champions:** Georgia (SEC), Indiana (Big Ten), Utah (Big 12), Miami (ACC)
-- **Group of Six auto-bid:** New Mexico (#17) — the highest-ranked projected Group-of-Six champion.
+- **Power Four champions:** Georgia (SEC), Indiana (Big Ten), Utah (Big 12), Wake Forest (ACC)
+- **Group of Six auto-bid:** New Mexico (#14) — the highest-ranked projected Group-of-Six champion.
 - **Notre Dame:** in at #4 — an independent, awarded an auto-bid whenever it lands in the top 12.
 
 ## First Four Out
 
-Iowa (#12) · Ohio State (#13) · Ole Miss (#14) · USC (#15) · Houston (#16)
+Ohio State (#12) · Iowa (#13) · Ole Miss (#15) · Houston (#16) · USC (#17)
 
 ## How this projection works
 
