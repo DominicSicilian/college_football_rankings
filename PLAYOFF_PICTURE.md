@@ -1,13 +1,13 @@
-# 2026 College Football Playoff Picture — Week 14
+# 2026 College Football Playoff — The CFP by Our Rankings (Week 14)
 
-> Auto-generated 2026-12-07 14:18 UTC from the current SPI board (`spi_rankings_2026_w14.csv`).
+> Auto-generated 2026-12-07 14:20 UTC from the current SPI board (`spi_rankings_2026_w14.csv`).
 > Do not edit by hand — run `python generate_markdown_reports.py` instead.
 
-Projected 12-team College Football Playoff field, built straight off the current SPI rankings. This is a *projection from the model*, not an official CFP Selection Committee bracket.
+The 12-team College Football Playoff field **as the SPI rankings would set it**. The conference championships have been decided, so the champions here are final; the at-large bids and all seeding then follow this model's board. In other words: the bracket the Playoff would produce if it seeded strictly by these rankings — not the official Selection Committee bracket, which may differ.
 
 [Rankings →](RANKINGS.md) &nbsp;•&nbsp; [This week's games →](UPCOMING.md) &nbsp;•&nbsp; [Back to README →](README.md)
 
-## Projected Field
+## Field
 
 **First-round byes:** **(1) Georgia** · **(2) Utah** · **(3) Wake Forest** · **(4) Notre Dame**
 
@@ -50,36 +50,36 @@ Seeds 1-4 are byed into the quarterfinals. Seeds 5-12 meet in the first round at
     (6) Texas            vs (11) Tennessee       →  (3) Wake Forest
 ```
 
-## Projected Conference Champions
+## Conference Champions
 
-Each conference's title game is taken as its top two teams in the standings; the higher-ranked (SPI) of the two is projected to win.
+Champions decided on the field (✅). Any conference still showing *set*/*proj.* has a title game that is scheduled or not yet set, with the higher-ranked (SPI) team projected to win.
 
-| Conference | Projected Champion | Title Game (projected winner first) | Set? |
+| Conference | Champion | Title Game (winner first) | Status |
 |:---|:---|:---|:---:|
-| SEC | Georgia (#1) | #1 Georgia over #11 Tennessee | proj. |
-| Big 12 | Utah (#2) | #2 Utah over #9 Texas Tech | proj. |
-| ACC | Wake Forest (#3) | #3 Wake Forest over #5 Miami | proj. |
-| Big Ten | Indiana (#8) | #8 Indiana over #13 Iowa | proj. |
-| Mountain West | New Mexico (#14) | #14 New Mexico over #40 North Dakota State | proj. |
-| American | UTSA (#23) | #23 UTSA over #49 North Texas | proj. |
-| Pac-12 | Boise State (#26) | #26 Boise State over #55 Oregon State | proj. |
-| Conference USA | Liberty (#31) | #31 Liberty over #59 Jacksonville State | proj. |
-| Mid-American | Toledo (#37) | #37 Toledo over #79 Buffalo | proj. |
-| Sun Belt | Georgia Southern (#39) | #39 Georgia Southern over #41 Louisiana Tech | proj. |
+| SEC | Georgia (#1) | #1 Georgia def. #6 Texas | ✅ final |
+| Big 12 | Utah (#2) | #2 Utah def. #9 Texas Tech | ✅ final |
+| ACC | Wake Forest (#3) | #3 Wake Forest def. #5 Miami | ✅ final |
+| Big Ten | Indiana (#8) | #8 Indiana def. #24 UCLA | ✅ final |
+| Mountain West | New Mexico (#14) | #14 New Mexico def. #40 North Dakota State | ✅ final |
+| American | UTSA (#23) | #23 UTSA def. #49 North Texas | ✅ final |
+| Pac-12 | Boise State (#26) | #26 Boise State def. #112 San Diego State | ✅ final |
+| Mid-American | Toledo (#37) | #37 Toledo def. #79 Buffalo | ✅ final |
+| Sun Belt | Georgia Southern (#39) | #39 Georgia Southern def. #41 Louisiana Tech | ✅ final |
+| Conference USA | Jacksonville State (#59) | #59 Jacksonville State def. #31 Liberty | ✅ final |
 
 ## Automatic Bids
 
 - **Power Four champions:** Georgia (SEC), Indiana (Big Ten), Utah (Big 12), Wake Forest (ACC)
-- **Group of Six auto-bid:** New Mexico (#14) — the highest-ranked projected Group-of-Six champion.
+- **Group of Six auto-bid:** New Mexico (#14) — the highest-ranked Group-of-Six champion.
 - **Notre Dame:** in at #4 — an independent, awarded an auto-bid whenever it lands in the top 12.
 
 ## First Four Out
 
 Ohio State (#12) · Iowa (#13) · Ole Miss (#15) · Houston (#16) · USC (#17)
 
-## How this projection works
+## How this bracket is built
 
-1. **Conference champions.** Once a title game is set, the actual scheduled matchup is used and the higher-ranked (SPI) team is projected to win. Before it is set, the conference's top two in the standings are used instead.
+1. **Conference champions.** The actual champions — the teams that won their conference title games.
 2. **Automatic bids (5).** The four Power-Four champions, plus the highest-ranked Group-of-Six champion.
 3. **Notre Dame.** As an independent it has no conference to win, but it takes a bid whenever it is ranked in the top 12.
 4. **At-large.** The remaining spots go to the highest-ranked teams left.
