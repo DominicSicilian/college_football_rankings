@@ -1,9 +1,9 @@
-# 2026 SPI Rankings — Week 14
+# 2026 SPI Rankings — Week 15
 
-> Auto-generated 2026-12-07 16:12 UTC from `data_exports/spi_rankings_2026_w14.csv`.
+> Auto-generated 2026-12-14 16:20 UTC from `data_exports/spi_rankings_2026_w15.csv`.
 > Do not edit by hand — run `python generate_markdown_reports.py` instead.
 
-**Release:** Week 14 &nbsp;•&nbsp; **Teams ranked:** 138 &nbsp;•&nbsp; [Season Predictions →](PREDICTIONS.md) &nbsp;•&nbsp; [Playoff Picture →](PLAYOFF_PICTURE.md) &nbsp;•&nbsp; [Back to README →](README.md)
+**Release:** Week 15 &nbsp;•&nbsp; **Teams ranked:** 138 &nbsp;•&nbsp; [Season Predictions →](PREDICTIONS.md) &nbsp;•&nbsp; [Playoff Picture →](PLAYOFF_PICTURE.md) &nbsp;•&nbsp; [Back to README →](README.md)
 
 > [!NOTE]
 > Computed from games played this season — 100% of teams have played.
@@ -20,8 +20,8 @@ components behind each team's SPI. Full-FBS breakdowns of each component — plu
 | 1 | **Georgia** | SEC | 12-1 | 96.89 | 1.000 | 0.952 |
 | 2 | **Utah** | Big 12 | 13-0 | 85.90 | 0.597 | 1.000 |
 | 3 | **Wake Forest** | ACC | 12-1 | 74.01 | 0.895 | 0.657 |
-| 4 | **Notre Dame** | Notre Dame | 11-1 | 71.87 | 0.810 | 0.669 |
-| 5 | **Miami** | ACC | 11-2 | 71.24 | 0.766 | 0.684 |
+| 4 | **Miami** | ACC | 11-2 | 71.24 | 0.766 | 0.684 |
+| 5 | **Notre Dame** | Notre Dame | 11-1 | 70.85 | 0.810 | 0.654 |
 | 6 | **Texas** | SEC | 10-3 | 52.89 | -0.000 | 0.814 |
 | 7 | **BYU** | Big 12 | 10-2 | 52.34 | 0.283 | 0.653 |
 | 8 | **Indiana** | Big Ten | 11-2 | 42.45 | 0.363 | 0.457 |
@@ -53,8 +53,8 @@ components behind each team's SPI. Full-FBS breakdowns of each component — plu
 | 1 | Georgia | SEC | 12-1 | 96.89 | 1.000 | 0.952 |
 | 2 | Utah | Big 12 | 13-0 | 85.90 | 0.597 | 1.000 |
 | 3 | Wake Forest | ACC | 12-1 | 74.01 | 0.895 | 0.657 |
-| 4 | Notre Dame | Notre Dame | 11-1 | 71.87 | 0.810 | 0.669 |
-| 5 | Miami | ACC | 11-2 | 71.24 | 0.766 | 0.684 |
+| 4 | Miami | ACC | 11-2 | 71.24 | 0.766 | 0.684 |
+| 5 | Notre Dame | Notre Dame | 11-1 | 70.85 | 0.810 | 0.654 |
 | 6 | Texas | SEC | 10-3 | 52.89 | -0.000 | 0.814 |
 | 7 | BYU | Big 12 | 10-2 | 52.34 | 0.283 | 0.653 |
 | 8 | Indiana | Big Ten | 11-2 | 42.45 | 0.363 | 0.457 |
@@ -75,8 +75,8 @@ components behind each team's SPI. Full-FBS breakdowns of each component — plu
 | 23 | UTSA | American | 11-2 | 13.44 | -0.240 | 0.336 |
 | 24 | UCLA | Big Ten | 10-3 | 12.19 | -0.021 | 0.199 |
 | 25 | Louisville | ACC | 8-4 | 11.37 | 0.336 | -0.006 |
-| 26 | Boise State | Pac-12 | 11-2 | 10.66 | 0.216 | 0.048 |
-| 27 | Air Force | Mountain West | 9-3 | 6.16 | 0.118 | 0.032 |
+| 26 | Boise State | Pac-12 | 11-2 | 10.15 | 0.216 | 0.040 |
+| 27 | Air Force | Mountain West | 9-3 | 5.65 | 0.118 | 0.024 |
 | 28 | James Madison | Sun Belt | 9-3 | 4.40 | 0.520 | -0.212 |
 | 29 | Oklahoma State | Big 12 | 8-4 | 2.83 | 0.083 | -0.001 |
 | 30 | Oklahoma | SEC | 8-4 | 2.21 | -0.518 | 0.313 |
@@ -85,55 +85,55 @@ components behind each team's SPI. Full-FBS breakdowns of each component — plu
 | 33 | Wisconsin | Big Ten | 8-4 | -1.96 | -0.024 | -0.017 |
 | 34 | Missouri | SEC | 7-5 | -3.17 | -0.184 | 0.050 |
 | 35 | Nebraska | Big Ten | 7-5 | -4.34 | 0.292 | -0.224 |
-| 36 | Duke | ACC | 7-5 | -7.62 | 0.160 | -0.203 |
+| 36 | Duke | ACC | 7-5 | -7.11 | 0.160 | -0.196 |
 | 37 | Toledo | Mid-American | 11-2 | -7.71 | 0.078 | -0.160 |
 | 38 | Washington | Big Ten | 8-4 | -9.16 | -0.236 | -0.014 |
-| 39 | Georgia Southern | Sun Belt | 9-4 | -9.80 | 0.186 | -0.251 |
-| 40 | North Dakota State | Mountain West | 10-3 | -10.04 | -0.055 | -0.125 |
-| 41 | Louisiana Tech | Sun Belt | 9-4 | -10.08 | 0.144 | -0.233 |
+| 39 | Louisiana Tech | Sun Belt | 9-4 | -9.57 | 0.144 | -0.225 |
+| 40 | Georgia Southern | Sun Belt | 9-4 | -9.80 | 0.186 | -0.251 |
+| 41 | North Dakota State | Mountain West | 10-3 | -10.04 | -0.055 | -0.125 |
 | 42 | South Carolina | SEC | 6-6 | -11.50 | -0.236 | -0.050 |
-| 43 | SMU | ACC | 7-5 | -12.70 | -0.005 | -0.193 |
-| 44 | Louisiana | Sun Belt | 9-3 | -13.05 | 0.071 | -0.239 |
-| 45 | Memphis | American | 8-4 | -13.40 | 0.276 | -0.355 |
+| 43 | Louisiana | Sun Belt | 9-3 | -12.54 | 0.071 | -0.231 |
+| 44 | SMU | ACC | 7-5 | -12.70 | -0.005 | -0.193 |
+| 45 | Memphis | American | 8-4 | -12.89 | 0.276 | -0.347 |
 | 46 | Northwestern | Big Ten | 7-5 | -15.42 | -0.052 | -0.209 |
 | 47 | Tulsa | American | 7-5 | -16.15 | 0.329 | -0.426 |
 | 48 | Baylor | Big 12 | 6-6 | -16.59 | -0.016 | -0.247 |
 | 49 | North Texas | American | 8-5 | -16.83 | 0.067 | -0.295 |
-| 50 | Florida Atlantic | American | 8-4 | -17.64 | -0.143 | -0.194 |
+| 50 | Florida Atlantic | American | 8-4 | -18.15 | -0.143 | -0.202 |
 | 51 | North Carolina | ACC | 6-6 | -21.58 | -0.202 | -0.223 |
 | 52 | Iowa State | Big 12 | 6-6 | -24.73 | -0.314 | -0.211 |
 | 53 | Penn State | Big Ten | 7-5 | -25.14 | 0.087 | -0.434 |
-| 54 | UNLV | Mountain West | 8-4 | -25.17 | -0.269 | -0.243 |
+| 54 | UNLV | Mountain West | 8-4 | -25.68 | -0.269 | -0.250 |
 | 55 | Oregon State | Pac-12 | 7-5 | -27.08 | 0.294 | -0.575 |
 | 56 | Cincinnati | Big 12 | 6-6 | -27.15 | -0.269 | -0.273 |
 | 57 | Texas State | Pac-12 | 7-5 | -27.40 | 0.077 | -0.463 |
 | 58 | UCF | Big 12 | 6-6 | -30.01 | -0.135 | -0.389 |
 | 59 | Jacksonville State | Conference USA | 10-3 | -31.51 | -0.171 | -0.393 |
-| 60 | Army | American | 6-5 | -34.26 | 0.065 | -0.562 |
+| 60 | Army | American | 7-5 | -32.78 | 0.034 | -0.523 |
 | 61 | Michigan | Big Ten | 6-6 | -34.68 | -0.622 | -0.199 |
 | 62 | West Virginia | Big 12 | 5-7 | -34.68 | -0.289 | -0.378 |
-| 63 | Illinois | Big Ten | 6-6 | -37.77 | -0.371 | -0.381 |
+| 63 | Illinois | Big Ten | 6-6 | -37.26 | -0.371 | -0.373 |
 | 64 | Stanford | ACC | 7-5 | -37.81 | -0.776 | -0.164 |
 | 65 | Arizona State | Big 12 | 6-6 | -37.92 | -0.456 | -0.338 |
 | 66 | Virginia | ACC | 7-5 | -37.96 | -0.224 | -0.464 |
 | 67 | Western Michigan | Mid-American | 8-4 | -40.46 | -0.039 | -0.602 |
 | 68 | UConn | UConn | 7-5 | -40.60 | 0.098 | -0.677 |
 | 69 | Florida State | ACC | 5-7 | -41.13 | -0.300 | -0.471 |
-| 70 | Navy | American | 5-6 | -42.52 | -0.215 | -0.539 |
-| 71 | TCU | Big 12 | 5-7 | -43.03 | -0.345 | -0.476 |
-| 72 | Colorado | Big 12 | 5-7 | -43.59 | -0.365 | -0.474 |
+| 70 | TCU | Big 12 | 5-7 | -43.03 | -0.345 | -0.476 |
+| 71 | Colorado | Big 12 | 5-7 | -43.59 | -0.365 | -0.474 |
+| 72 | South Florida | American | 7-5 | -43.76 | -0.314 | -0.504 |
 | 73 | Virginia Tech | ACC | 6-6 | -44.00 | -0.204 | -0.567 |
-| 74 | South Florida | American | 7-5 | -44.78 | -0.314 | -0.520 |
-| 75 | Clemson | ACC | 8-4 | -44.94 | -0.956 | -0.176 |
-| 76 | Miami (OH) | Mid-American | 8-4 | -45.14 | -0.387 | -0.486 |
-| 77 | Mississippi State | SEC | 5-7 | -45.45 | -0.540 | -0.409 |
-| 78 | Ohio | Mid-American | 8-4 | -46.79 | -0.244 | -0.589 |
-| 79 | Buffalo | Mid-American | 9-4 | -49.88 | -0.324 | -0.593 |
-| 80 | Syracuse | ACC | 5-7 | -49.90 | -0.489 | -0.504 |
-| 81 | Pittsburgh | ACC | 6-6 | -50.72 | -0.290 | -0.624 |
-| 82 | Wyoming | Mountain West | 7-5 | -51.07 | -0.438 | -0.550 |
-| 83 | South Alabama | Sun Belt | 7-5 | -52.46 | -0.337 | -0.626 |
-| 84 | East Carolina | American | 7-5 | -53.56 | -0.639 | -0.480 |
+| 74 | Clemson | ACC | 8-4 | -44.94 | -0.956 | -0.176 |
+| 75 | Miami (OH) | Mid-American | 8-4 | -45.14 | -0.387 | -0.486 |
+| 76 | Mississippi State | SEC | 5-7 | -45.45 | -0.540 | -0.409 |
+| 77 | Ohio | Mid-American | 8-4 | -46.79 | -0.244 | -0.589 |
+| 78 | Buffalo | Mid-American | 9-4 | -49.88 | -0.324 | -0.593 |
+| 79 | Syracuse | ACC | 5-7 | -49.90 | -0.489 | -0.504 |
+| 80 | Pittsburgh | ACC | 6-6 | -50.72 | -0.290 | -0.624 |
+| 81 | Wyoming | Mountain West | 7-5 | -51.07 | -0.438 | -0.550 |
+| 82 | Navy | American | 5-7 | -51.40 | -0.234 | -0.665 |
+| 83 | South Alabama | Sun Belt | 7-5 | -51.95 | -0.337 | -0.618 |
+| 84 | East Carolina | American | 7-5 | -53.05 | -0.639 | -0.472 |
 | 85 | Minnesota | Big Ten | 6-6 | -53.61 | -0.854 | -0.365 |
 | 86 | Texas A&M | SEC | 4-8 | -54.02 | -0.554 | -0.533 |
 | 87 | NC State | ACC | 5-7 | -56.53 | -0.274 | -0.722 |
@@ -145,14 +145,14 @@ components behind each team's SPI. Full-FBS breakdowns of each component — plu
 | 93 | Arkansas | SEC | 4-8 | -70.68 | -1.121 | -0.484 |
 | 94 | Tulane | American | 6-6 | -71.35 | -0.859 | -0.635 |
 | 95 | Georgia State | Sun Belt | 5-7 | -72.75 | -0.136 | -1.046 |
-| 96 | Vanderbilt | SEC | 4-8 | -74.15 | -1.204 | -0.492 |
-| 97 | Kansas State | Big 12 | 4-8 | -74.34 | -0.417 | -0.919 |
-| 98 | UAB | American | 6-6 | -74.87 | -0.839 | -0.700 |
-| 99 | Marshall | Sun Belt | 7-5 | -74.98 | -0.850 | -0.696 |
-| 100 | Boston College | ACC | 5-7 | -75.07 | -0.773 | -0.739 |
-| 101 | Michigan State | Big Ten | 4-8 | -75.62 | -0.831 | -0.716 |
-| 102 | Kennesaw State | Conference USA | 6-6 | -76.21 | -0.364 | -0.977 |
-| 103 | Delaware | Conference USA | 6-6 | -76.22 | -0.176 | -1.078 |
+| 96 | Kansas State | Big 12 | 4-8 | -73.83 | -0.417 | -0.911 |
+| 97 | Vanderbilt | SEC | 4-8 | -74.15 | -1.204 | -0.492 |
+| 98 | Marshall | Sun Belt | 7-5 | -74.98 | -0.850 | -0.696 |
+| 99 | Boston College | ACC | 5-7 | -75.07 | -0.773 | -0.739 |
+| 100 | Michigan State | Big Ten | 4-8 | -75.62 | -0.831 | -0.716 |
+| 101 | Kennesaw State | Conference USA | 6-6 | -76.21 | -0.364 | -0.977 |
+| 102 | Delaware | Conference USA | 6-6 | -76.22 | -0.176 | -1.078 |
+| 103 | UAB | American | 6-6 | -76.40 | -0.839 | -0.724 |
 | 104 | Nevada | Mountain West | 5-7 | -78.76 | -0.423 | -0.984 |
 | 105 | Middle Tennessee | Conference USA | 7-5 | -79.02 | -0.586 | -0.900 |
 | 106 | Purdue | Big Ten | 3-9 | -81.90 | -1.025 | -0.708 |
@@ -160,10 +160,10 @@ components behind each team's SPI. Full-FBS breakdowns of each component — plu
 | 108 | Utah State | Pac-12 | 5-7 | -84.96 | -0.604 | -0.982 |
 | 109 | California | ACC | 4-8 | -85.69 | -0.945 | -0.809 |
 | 110 | Georgia Tech | ACC | 3-9 | -86.46 | -1.027 | -0.777 |
-| 111 | Arkansas State | Sun Belt | 5-7 | -87.92 | -0.491 | -1.088 |
+| 111 | Arkansas State | Sun Belt | 5-7 | -88.43 | -0.491 | -1.096 |
 | 112 | San Diego State | Pac-12 | 6-7 | -94.86 | -0.825 | -1.015 |
 | 113 | Rutgers | Big Ten | 3-9 | -95.97 | -0.598 | -1.155 |
-| 114 | Southern Miss | Sun Belt | 4-8 | -97.01 | -0.611 | -1.163 |
+| 114 | Southern Miss | Sun Belt | 4-8 | -96.50 | -0.611 | -1.155 |
 | 115 | Hawai'i | Mountain West | 4-8 | -98.94 | -0.677 | -1.158 |
 | 116 | Eastern Michigan | Mid-American | 5-7 | -102.80 | -0.693 | -1.208 |
 | 117 | Florida International | Conference USA | 5-7 | -104.48 | -0.545 | -1.314 |
@@ -171,8 +171,8 @@ components behind each team's SPI. Full-FBS breakdowns of each component — plu
 | 119 | Western Kentucky | Conference USA | 4-8 | -106.99 | -0.741 | -1.247 |
 | 120 | Troy | Sun Belt | 4-8 | -110.41 | -0.796 | -1.270 |
 | 121 | Coastal Carolina | Sun Belt | 4-8 | -111.11 | -0.647 | -1.361 |
-| 122 | Temple | American | 3-9 | -113.82 | -0.785 | -1.328 |
-| 123 | Rice | American | 2-10 | -118.78 | -0.836 | -1.377 |
+| 122 | Temple | American | 3-9 | -114.33 | -0.785 | -1.336 |
+| 123 | Rice | American | 2-10 | -117.76 | -0.836 | -1.362 |
 | 124 | Washington State | Pac-12 | 3-9 | -118.82 | -0.692 | -1.455 |
 | 125 | Colorado State | Pac-12 | 3-9 | -118.83 | -0.881 | -1.354 |
 | 126 | Old Dominion | Sun Belt | 3-9 | -128.27 | -1.120 | -1.370 |
@@ -181,10 +181,10 @@ components behind each team's SPI. Full-FBS breakdowns of each component — plu
 | 129 | New Mexico State | Conference USA | 3-9 | -137.78 | -0.752 | -1.715 |
 | 130 | Bowling Green | Mid-American | 3-9 | -142.06 | -1.085 | -1.601 |
 | 131 | Kent State | Mid-American | 3-9 | -142.42 | -1.081 | -1.609 |
-| 132 | UL Monroe | Sun Belt | 2-10 | -144.11 | -1.000 | -1.679 |
+| 132 | UL Monroe | Sun Belt | 2-10 | -143.60 | -1.000 | -1.671 |
 | 133 | Akron | Mid-American | 2-10 | -149.26 | -1.025 | -1.744 |
-| 134 | Charlotte | American | 1-11 | -152.95 | -1.261 | -1.674 |
-| 135 | Northern Illinois | Mountain West | 1-11 | -153.01 | -1.204 | -1.705 |
+| 134 | Northern Illinois | Mountain West | 1-11 | -153.01 | -1.204 | -1.705 |
+| 135 | Charlotte | American | 1-11 | -153.46 | -1.261 | -1.682 |
 | 136 | UTEP | Mountain West | 1-11 | -153.89 | -1.156 | -1.745 |
 | 137 | Sam Houston | Conference USA | 1-11 | -162.62 | -0.768 | -2.088 |
 | 138 | Sacramento State | Mid-American | 2-10 | -168.71 | -1.259 | -1.917 |
@@ -196,15 +196,15 @@ components behind each team's SPI. Full-FBS breakdowns of each component — plu
 | # | Conference | Teams | Avg SPI | Top-25 Teams | Best Rank | Cross-Conf W-L |
 |---:|:---|---:|---:|---:|---:|:---:|
 | 1 | SEC | 16 | 3.71 | 8 | 1 | 45-3 |
-| 2 | Notre Dame | 1 | 71.87 | 1 | 4 | 11-1 |
-| 3 | Big 12 | 16 | -9.99 | 5 | 2 | 40-8 |
-| 4 | Big Ten | 18 | -19.05 | 6 | 8 | 43-11 |
-| 5 | ACC | 17 | -29.15 | 3 | 3 | 37-19 |
+| 2 | Notre Dame | 1 | 70.85 | 1 | 5 | 11-1 |
+| 3 | Big 12 | 16 | -9.96 | 5 | 2 | 40-8 |
+| 4 | Big Ten | 18 | -19.02 | 6 | 8 | 43-11 |
+| 5 | ACC | 17 | -29.12 | 3 | 3 | 37-19 |
 | 6 | UConn | 1 | -40.60 | 0 | 68 | 7-5 |
-| 7 | American | 14 | -54.11 | 1 | 23 | 28-26 |
-| 8 | Mountain West | 10 | -63.77 | 1 | 14 | 19-20 |
-| 9 | Sun Belt | 14 | -69.09 | 0 | 28 | 27-29 |
-| 10 | Pac-12 | 8 | -66.16 | 0 | 26 | 15-17 |
+| 7 | American | 14 | -54.63 | 1 | 23 | 28-26 |
+| 8 | Mountain West | 10 | -63.87 | 1 | 14 | 19-20 |
+| 9 | Sun Belt | 14 | -68.95 | 0 | 28 | 27-29 |
+| 10 | Pac-12 | 8 | -66.22 | 0 | 26 | 15-17 |
 | 11 | Mid-American | 13 | -90.71 | 0 | 37 | 21-31 |
 | 12 | Conference USA | 10 | -90.30 | 0 | 31 | 16-24 |
 
@@ -222,8 +222,8 @@ A win adds the opponent's strength rating; a loss subtracts (1 − that rating),
 | 2 | Georgia | SEC | 12-1 | 0.952 | Texas (+0.875) | Auburn (-0.438) |
 | 3 | Texas | SEC | 10-3 | 0.814 | Tennessee (+0.938) | Florida (-0.375) |
 | 4 | Miami | ACC | 11-2 | 0.684 | Wake Forest (+0.667) | Wake Forest (-0.333) |
-| 5 | Notre Dame | Notre Dame | 11-1 | 0.669 | Miami (+0.627) | BYU (-0.271) |
-| 6 | Wake Forest | ACC | 12-1 | 0.657 | Miami (+0.627) | Miami (-0.373) |
+| 5 | Wake Forest | ACC | 12-1 | 0.657 | Miami (+0.627) | Miami (-0.373) |
+| 6 | Notre Dame | Notre Dame | 11-1 | 0.654 | Miami (+0.627) | BYU (-0.271) |
 | 7 | BYU | Big 12 | 10-2 | 0.653 | Notre Dame (+0.917) | UCF (-0.531) |
 | 8 | Texas Tech | Big 12 | 11-2 | 0.597 | Arizona (+0.677) | Cincinnati (-0.740) |
 | 9 | Indiana | Big Ten | 11-2 | 0.457 | UCLA (+0.667) | Washington (-0.542) |
@@ -245,8 +245,8 @@ A win adds the opponent's strength rating; a loss subtracts (1 − that rating),
 | 25 | LSU | SEC | 7-5 | 0.176 | Auburn (+0.562) | Kentucky (-0.500) |
 | 26 | Oregon | Big Ten | 8-4 | 0.110 | Ohio State (+0.625) | Illinois (-0.708) |
 | 27 | Missouri | SEC | 7-5 | 0.050 | Florida (+0.625) | Mississippi State (-0.750) |
-| 28 | Boise State | Pac-12 | 11-2 | 0.048 | Memphis (+0.429) | San Diego State (-0.844) |
-| 29 | Air Force | Mountain West | 9-3 | 0.032 | UConn (+0.583) | Wyoming (-0.708) |
+| 28 | Boise State | Pac-12 | 11-2 | 0.040 | Memphis (+0.393) | San Diego State (-0.844) |
+| 29 | Air Force | Mountain West | 9-3 | 0.024 | UConn (+0.583) | Wyoming (-0.708) |
 | 30 | Oklahoma State | Big 12 | 8-4 | -0.001 | Oregon (+0.583) | Tulsa (-0.714) |
 | 31 | Louisville | ACC | 8-4 | -0.006 | SMU (+0.471) | NC State (-0.843) |
 | 32 | Washington | Big Ten | 8-4 | -0.014 | Indiana (+0.750) | Minnesota (-0.750) |
@@ -257,62 +257,62 @@ A win adds the opponent's strength rating; a loss subtracts (1 − that rating),
 | 37 | Stanford | ACC | 7-5 | -0.164 | SMU (+0.471) | Duke (-0.608) |
 | 38 | Clemson | ACC | 8-4 | -0.176 | Duke (+0.392) | Georgia Tech (-0.961) |
 | 39 | SMU | ACC | 7-5 | -0.193 | Virginia (+0.510) | Syracuse (-0.882) |
-| 40 | Florida Atlantic | American | 8-4 | -0.194 | UTSA (+0.500) | Tulsa (-0.714) |
+| 40 | Duke | ACC | 7-5 | -0.196 | Virginia (+0.510) | Georgia Tech (-0.961) |
 | 41 | Michigan | Big Ten | 6-6 | -0.199 | Oklahoma (+0.750) | Michigan State (-0.875) |
-| 42 | Duke | ACC | 7-5 | -0.203 | Virginia (+0.510) | Georgia Tech (-0.961) |
+| 42 | Florida Atlantic | American | 8-4 | -0.202 | UTSA (+0.500) | Tulsa (-0.714) |
 | 43 | Northwestern | Big Ten | 7-5 | -0.209 | Penn State (+0.375) | Minnesota (-0.750) |
 | 44 | Iowa State | Big 12 | 6-6 | -0.211 | Oklahoma State (+0.625) | UCF (-0.531) |
 | 45 | James Madison | Sun Belt | 9-3 | -0.212 | Georgia Southern (+0.333) | Troy (-0.929) |
 | 46 | North Carolina | ACC | 6-6 | -0.223 | UConn (+0.583) | Syracuse (-0.882) |
 | 47 | Nebraska | Big Ten | 7-5 | -0.224 | Ohio State (+0.625) | Illinois (-0.708) |
-| 48 | Louisiana Tech | Sun Belt | 9-4 | -0.233 | Army (+0.393) | Georgia Southern (-0.667) |
-| 49 | Louisiana | Sun Belt | 9-3 | -0.239 | South Alabama (+0.238) | Southern Miss (-0.881) |
-| 50 | UNLV | Mountain West | 8-4 | -0.243 | New Mexico (+0.417) | Air Force (-0.750) |
-| 51 | Baylor | Big 12 | 6-6 | -0.247 | UCF (+0.469) | Kansas (-0.844) |
+| 48 | Louisiana Tech | Sun Belt | 9-4 | -0.225 | Army (+0.429) | Georgia Southern (-0.667) |
+| 49 | Louisiana | Sun Belt | 9-3 | -0.231 | UAB (+0.250) | Southern Miss (-0.881) |
+| 50 | Baylor | Big 12 | 6-6 | -0.247 | UCF (+0.469) | Kansas (-0.844) |
+| 51 | UNLV | Mountain West | 8-4 | -0.250 | New Mexico (+0.417) | Air Force (-0.750) |
 | 52 | Georgia Southern | Sun Belt | 9-4 | -0.251 | Louisiana Tech (+0.310) | Jacksonville State (-0.925) |
 | 53 | Liberty | Conference USA | 11-2 | -0.253 | Coastal Carolina (+0.143) | Jacksonville State (-0.925) |
 | 54 | Cincinnati | Big 12 | 6-6 | -0.273 | Texas Tech (+0.781) | West Virginia (-0.896) |
-| 55 | North Texas | American | 8-5 | -0.295 | Florida Atlantic (+0.357) | Tulane (-0.821) |
+| 55 | North Texas | American | 8-5 | -0.295 | Florida Atlantic (+0.357) | Texas State (-0.812) |
 | 56 | Arizona State | Big 12 | 6-6 | -0.338 | UCF (+0.469) | Texas A&M (-0.875) |
-| 57 | Memphis | American | 8-4 | -0.355 | Army (+0.393) | Temple (-0.893) |
+| 57 | Memphis | American | 8-4 | -0.347 | Army (+0.429) | Temple (-0.893) |
 | 58 | Minnesota | Big Ten | 6-6 | -0.365 | Iowa (+0.708) | Purdue (-0.958) |
-| 59 | West Virginia | Big 12 | 5-7 | -0.378 | Virginia (+0.510) | Kansas (-0.844) |
-| 60 | Illinois | Big Ten | 6-6 | -0.381 | Oregon (+0.583) | Purdue (-0.958) |
+| 59 | Illinois | Big Ten | 6-6 | -0.373 | Oregon (+0.583) | Purdue (-0.958) |
+| 60 | West Virginia | Big 12 | 5-7 | -0.378 | Virginia (+0.510) | Kansas (-0.844) |
 | 61 | UCF | Big 12 | 6-6 | -0.389 | BYU (+0.729) | Colorado (-0.792) |
 | 62 | Jacksonville State | Conference USA | 10-3 | -0.393 | Georgia Southern (+0.333) | Western Kentucky (-0.975) |
 | 63 | Mississippi State | SEC | 5-7 | -0.409 | Missouri (+0.375) | Vanderbilt (-0.938) |
-| 64 | Tulsa | American | 7-5 | -0.426 | Oklahoma State (+0.625) | Arkansas (-0.812) |
+| 64 | Tulsa | American | 7-5 | -0.426 | Oklahoma State (+0.625) | Navy (-0.821) |
 | 65 | Penn State | Big Ten | 7-5 | -0.434 | Washington (+0.458) | Rutgers (-0.917) |
 | 66 | Texas State | Pac-12 | 7-5 | -0.463 | North Texas (+0.464) | Utah State (-0.875) |
 | 67 | Virginia | ACC | 7-5 | -0.464 | North Carolina (+0.353) | West Virginia (-0.896) |
 | 68 | Florida State | ACC | 5-7 | -0.471 | Virginia (+0.510) | NC State (-0.843) |
-| 69 | Colorado | Big 12 | 5-7 | -0.474 | Houston (+0.573) | Cincinnati (-0.740) |
-| 70 | TCU | Big 12 | 5-7 | -0.476 | Baylor (+0.521) | West Virginia (-0.896) |
-| 71 | East Carolina | American | 7-5 | -0.480 | Army (+0.393) | App State (-0.786) |
+| 69 | East Carolina | American | 7-5 | -0.472 | Army (+0.429) | App State (-0.786) |
+| 70 | Colorado | Big 12 | 5-7 | -0.474 | Houston (+0.573) | Cincinnati (-0.740) |
+| 71 | TCU | Big 12 | 5-7 | -0.476 | Baylor (+0.521) | West Virginia (-0.896) |
 | 72 | Arkansas | SEC | 4-8 | -0.484 | South Carolina (+0.312) | Texas A&M (-0.875) |
 | 73 | Miami (OH) | Mid-American | 8-4 | -0.486 | UConn (+0.583) | Bowling Green (-0.936) |
 | 74 | Vanderbilt | SEC | 4-8 | -0.492 | Mississippi State (+0.250) | Arkansas (-0.812) |
 | 75 | Syracuse | ACC | 5-7 | -0.504 | UConn (+0.583) | California (-0.922) |
-| 76 | South Florida | American | 7-5 | -0.520 | Army (+0.393) | Temple (-0.893) |
-| 77 | Texas A&M | SEC | 4-8 | -0.533 | Arizona State (+0.365) | South Carolina (-0.688) |
-| 78 | Navy | American | 5-6 | -0.539 | Memphis (+0.429) | UAB (-0.786) |
+| 76 | South Florida | American | 7-5 | -0.504 | Army (+0.429) | Temple (-0.893) |
+| 77 | Army | American | 7-5 | -0.523 | Florida Atlantic (+0.357) | South Florida (-0.857) |
+| 78 | Texas A&M | SEC | 4-8 | -0.533 | Arizona State (+0.365) | South Carolina (-0.688) |
 | 79 | Wyoming | Mountain West | 7-5 | -0.550 | UNLV (+0.333) | Colorado State (-0.969) |
-| 80 | Army | American | 6-5 | -0.562 | Florida Atlantic (+0.357) | South Florida (-0.857) |
-| 81 | Virginia Tech | ACC | 6-6 | -0.567 | Clemson (+0.549) | California (-0.922) |
-| 82 | Oregon State | Pac-12 | 7-5 | -0.575 | San Diego State (+0.156) | Fresno State (-0.906) |
-| 83 | Ohio | Mid-American | 8-4 | -0.589 | Central Michigan (+0.103) | Miami (OH) (-0.885) |
-| 84 | Buffalo | Mid-American | 9-4 | -0.593 | Toledo (+0.167) | Florida International (-0.958) |
-| 85 | Western Michigan | Mid-American | 8-4 | -0.602 | Buffalo (+0.154) | Miami (OH) (-0.885) |
+| 80 | Virginia Tech | ACC | 6-6 | -0.567 | Clemson (+0.549) | California (-0.922) |
+| 81 | Oregon State | Pac-12 | 7-5 | -0.575 | San Diego State (+0.156) | Fresno State (-0.906) |
+| 82 | Ohio | Mid-American | 8-4 | -0.589 | Central Michigan (+0.103) | Miami (OH) (-0.885) |
+| 83 | Buffalo | Mid-American | 9-4 | -0.593 | Toledo (+0.167) | Florida International (-0.958) |
+| 84 | Western Michigan | Mid-American | 8-4 | -0.602 | Buffalo (+0.154) | Miami (OH) (-0.885) |
+| 85 | South Alabama | Sun Belt | 7-5 | -0.618 | App State (+0.214) | Marshall (-0.810) |
 | 86 | Pittsburgh | ACC | 6-6 | -0.624 | UCF (+0.469) | California (-0.922) |
-| 87 | South Alabama | Sun Belt | 7-5 | -0.626 | App State (+0.214) | Tulane (-0.821) |
-| 88 | Tulane | American | 6-6 | -0.635 | North Texas (+0.464) | Kansas State (-0.948) |
+| 87 | Tulane | American | 6-6 | -0.635 | North Texas (+0.464) | Kansas State (-0.948) |
+| 88 | Navy | American | 5-7 | -0.665 | Memphis (+0.393) | Air Force (-0.750) |
 | 89 | UConn | UConn | 7-5 | -0.677 | Wyoming (+0.292) | Miami (OH) (-0.885) |
 | 90 | App State | Sun Belt | 7-5 | -0.691 | East Carolina (+0.321) | Old Dominion (-0.952) |
 | 91 | Marshall | Sun Belt | 7-5 | -0.696 | South Alabama (+0.238) | Coastal Carolina (-0.857) |
-| 92 | UAB | American | 6-6 | -0.700 | East Carolina (+0.321) | South Florida (-0.857) |
-| 93 | Purdue | Big Ten | 3-9 | -0.708 | Illinois (+0.292) | Maryland (-0.833) |
-| 94 | Michigan State | Big Ten | 4-8 | -0.716 | Michigan (+0.208) | Illinois (-0.708) |
-| 95 | NC State | ACC | 5-7 | -0.722 | Louisville (+0.588) | Vanderbilt (-0.938) |
+| 92 | Purdue | Big Ten | 3-9 | -0.708 | Illinois (+0.292) | Maryland (-0.833) |
+| 93 | Michigan State | Big Ten | 4-8 | -0.716 | Michigan (+0.208) | Illinois (-0.708) |
+| 94 | NC State | ACC | 5-7 | -0.722 | Louisville (+0.588) | Vanderbilt (-0.938) |
+| 95 | UAB | American | 6-6 | -0.724 | East Carolina (+0.321) | South Florida (-0.857) |
 | 96 | Boston College | ACC | 5-7 | -0.739 | Pittsburgh (+0.235) | Virginia Tech (-0.804) |
 | 97 | Georgia Tech | ACC | 3-9 | -0.777 | Clemson (+0.549) | Virginia Tech (-0.804) |
 | 98 | Kansas | Big 12 | 4-8 | -0.785 | Baylor (+0.521) | Kansas State (-0.948) |
@@ -321,7 +321,7 @@ A win adds the opponent's strength rating; a loss subtracts (1 − that rating),
 | 101 | Central Michigan | Mid-American | 6-6 | -0.871 | Wyoming (+0.292) | Miami (OH) (-0.885) |
 | 102 | Fresno State | Pac-12 | 6-6 | -0.880 | Oregon State (+0.219) | Utah State (-0.875) |
 | 103 | Middle Tennessee | Conference USA | 7-5 | -0.900 | Nevada (+0.208) | Kennesaw State (-0.933) |
-| 104 | Kansas State | Big 12 | 4-8 | -0.919 | Tulane (+0.179) | Colorado (-0.792) |
+| 104 | Kansas State | Big 12 | 4-8 | -0.911 | Tulane (+0.214) | Colorado (-0.792) |
 | 105 | Kennesaw State | Conference USA | 6-6 | -0.977 | Middle Tennessee (+0.058) | Missouri State (-0.967) |
 | 106 | Utah State | Pac-12 | 5-7 | -0.982 | Texas State (+0.188) | Idaho State (-1.000) |
 | 107 | Nevada | Mountain West | 5-7 | -0.984 | San José State (+0.167) | Montana State (-1.000) |
@@ -329,27 +329,27 @@ A win adds the opponent's strength rating; a loss subtracts (1 − that rating),
 | 109 | Massachusetts | Mid-American | 6-6 | -1.027 | Rutgers (+0.083) | Akron (-0.987) |
 | 110 | Georgia State | Sun Belt | 5-7 | -1.046 | App State (+0.214) | Coastal Carolina (-0.857) |
 | 111 | Delaware | Conference USA | 6-6 | -1.078 | Coastal Carolina (+0.143) | Middle Tennessee (-0.942) |
-| 112 | Arkansas State | Sun Belt | 5-7 | -1.088 | Southern Miss (+0.119) | UL Monroe (-0.976) |
+| 112 | Arkansas State | Sun Belt | 5-7 | -1.096 | Southern Miss (+0.119) | UL Monroe (-0.976) |
 | 113 | San José State | Mountain West | 5-8 | -1.146 | Hawai'i (+0.125) | Fresno State (-0.906) |
 | 114 | Rutgers | Big Ten | 3-9 | -1.155 | Penn State (+0.375) | Massachusetts (-0.923) |
-| 115 | Hawai'i | Mountain West | 4-8 | -1.158 | Northern Illinois (+0.083) | San José State (-0.833) |
-| 116 | Southern Miss | Sun Belt | 4-8 | -1.163 | Louisiana (+0.262) | Troy (-0.929) |
+| 115 | Southern Miss | Sun Belt | 4-8 | -1.155 | Louisiana (+0.262) | Troy (-0.929) |
+| 116 | Hawai'i | Mountain West | 4-8 | -1.158 | Northern Illinois (+0.083) | San José State (-0.833) |
 | 117 | Eastern Michigan | Mid-American | 5-7 | -1.208 | Massachusetts (+0.077) | Central Michigan (-0.897) |
 | 118 | Western Kentucky | Conference USA | 4-8 | -1.247 | Jacksonville State (+0.075) | New Mexico State (-0.983) |
 | 119 | Troy | Sun Belt | 4-8 | -1.270 | James Madison (+0.286) | UL Monroe (-0.976) |
 | 120 | Florida International | Conference USA | 5-7 | -1.314 | Buffalo (+0.154) | Delaware (-0.950) |
-| 121 | Temple | American | 3-9 | -1.328 | Memphis (+0.429) | Charlotte (-0.964) |
+| 121 | Temple | American | 3-9 | -1.336 | Memphis (+0.393) | Charlotte (-0.964) |
 | 122 | Colorado State | Pac-12 | 3-9 | -1.354 | Wyoming (+0.292) | Washington State (-0.938) |
 | 123 | Coastal Carolina | Sun Belt | 4-8 | -1.361 | Marshall (+0.190) | Old Dominion (-0.952) |
-| 124 | Old Dominion | Sun Belt | 3-9 | -1.370 | App State (+0.214) | Georgia State (-0.905) |
-| 125 | Rice | American | 2-10 | -1.377 | Temple (+0.107) | Fresno State (-0.906) |
+| 124 | Rice | American | 2-10 | -1.362 | Temple (+0.107) | Fresno State (-0.906) |
+| 125 | Old Dominion | Sun Belt | 3-9 | -1.370 | App State (+0.214) | Georgia State (-0.905) |
 | 126 | Washington State | Pac-12 | 3-9 | -1.455 | San Diego State (+0.156) | Kansas State (-0.948) |
 | 127 | Missouri State | Conference USA | 4-8 | -1.511 | Kennesaw State (+0.067) | Western Kentucky (-0.975) |
 | 128 | Ball State | Mid-American | 3-9 | -1.589 | Bowling Green (+0.064) | Kent State (-0.962) |
 | 129 | Bowling Green | Mid-American | 3-9 | -1.601 | Miami (OH) (+0.115) | Tarleton State (-1.000) |
 | 130 | Kent State | Mid-American | 3-9 | -1.609 | Ball State (+0.051) | Sacramento State (-0.974) |
-| 131 | Charlotte | American | 1-11 | -1.674 | Temple (+0.107) | The Citadel (-1.000) |
-| 132 | UL Monroe | Sun Belt | 2-10 | -1.679 | Arkansas State (+0.167) | SE Louisiana (-1.000) |
+| 131 | UL Monroe | Sun Belt | 2-10 | -1.671 | Arkansas State (+0.167) | SE Louisiana (-1.000) |
+| 132 | Charlotte | American | 1-11 | -1.682 | Temple (+0.107) | The Citadel (-1.000) |
 | 133 | Northern Illinois | Mountain West | 1-11 | -1.705 | UTEP (+0.042) | Illinois State (-1.000) |
 | 134 | New Mexico State | Conference USA | 3-9 | -1.715 | Western Kentucky (+0.025) | Missouri State (-0.967) |
 | 135 | Akron | Mid-American | 2-10 | -1.744 | Massachusetts (+0.077) | Kent State (-0.962) |
@@ -404,7 +404,7 @@ The on-field axis: how convincingly a team plays, from scoring and efficiency. *
 | 34 | Texas State | Pac-12 | 7-5 | 0.077 | +7.8 |
 | 35 | Louisiana | Sun Belt | 9-3 | 0.071 | +9.2 |
 | 36 | North Texas | American | 8-5 | 0.067 | +8.8 |
-| 37 | Army | American | 6-5 | 0.065 | +6.9 |
+| 37 | Army | American | 7-5 | 0.034 | +6.6 |
 | 38 | USC | Big Ten | 9-3 | 0.011 | +9.1 |
 | 39 | Texas | SEC | 10-3 | -0.000 | +12.2 |
 | 40 | SMU | ACC | 7-5 | -0.005 | +5.2 |
@@ -426,8 +426,8 @@ The on-field axis: how convincingly a team plays, from scoring and efficiency. *
 | 56 | Missouri | SEC | 7-5 | -0.184 | +6.2 |
 | 57 | North Carolina | ACC | 6-6 | -0.202 | +4.1 |
 | 58 | Virginia Tech | ACC | 6-6 | -0.204 | +3.6 |
-| 59 | Navy | American | 5-6 | -0.215 | -0.5 |
-| 60 | Virginia | ACC | 7-5 | -0.224 | +7.9 |
+| 59 | Virginia | ACC | 7-5 | -0.224 | +7.9 |
+| 60 | Navy | American | 5-7 | -0.234 | -0.7 |
 | 61 | Washington | Big Ten | 8-4 | -0.236 | +4.7 |
 | 62 | South Carolina | SEC | 6-6 | -0.236 | +3.4 |
 | 63 | UTSA | American | 11-2 | -0.240 | +4.4 |
@@ -557,11 +557,11 @@ Each team's own strength value — the weight SOR then applies to whoever plays 
 | 35 | Washington | Big Ten | 4 | 0.750 | 8 | 0.611 | 0.458 |
 | 36 | LSU | SEC | 1 | 1.000 | 10 | 0.438 | 0.438 |
 | 37 | Stanford | ACC | 5 | 0.667 | 7 | 0.647 | 0.431 |
-| 38 | Memphis | American | 7 | 0.500 | 3 | 0.857 | 0.429 |
+| 38 | Army | American | 7 | 0.500 | 3 | 0.857 | 0.429 |
 | 39 | Iowa State | Big 12 | 3 | 0.833 | 9 | 0.500 | 0.417 |
 | 40 | Nebraska | Big Ten | 4 | 0.750 | 9 | 0.556 | 0.417 |
 | 41 | New Mexico | Mountain West | 8 | 0.417 | 1 | 1.000 | 0.417 |
-| 42 | Army | American | 7 | 0.500 | 4 | 0.786 | 0.393 |
+| 42 | Memphis | American | 7 | 0.500 | 4 | 0.786 | 0.393 |
 | 43 | Duke | ACC | 5 | 0.667 | 8 | 0.588 | 0.392 |
 | 44 | North Dakota State | Mountain West | 8 | 0.417 | 2 | 0.900 | 0.375 |
 | 45 | Missouri | SEC | 1 | 1.000 | 11 | 0.375 | 0.375 |
@@ -585,7 +585,7 @@ Each team's own strength value — the weight SOR then applies to whoever plays 
 | 63 | Louisiana | Sun Belt | 9 | 0.333 | 4 | 0.786 | 0.262 |
 | 64 | Cincinnati | Big 12 | 3 | 0.833 | 12 | 0.312 | 0.260 |
 | 65 | Mississippi State | SEC | 1 | 1.000 | 13 | 0.250 | 0.250 |
-| 66 | Navy | American | 7 | 0.500 | 8 | 0.500 | 0.250 |
+| 66 | UAB | American | 7 | 0.500 | 8 | 0.500 | 0.250 |
 | 67 | Boise State | Pac-12 | 10 | 0.250 | 1 | 1.000 | 0.250 |
 | 68 | Minnesota | Big Ten | 4 | 0.750 | 13 | 0.333 | 0.250 |
 | 69 | Air Force | Mountain West | 8 | 0.417 | 5 | 0.600 | 0.250 |
@@ -593,7 +593,7 @@ Each team's own strength value — the weight SOR then applies to whoever plays 
 | 71 | Pittsburgh | ACC | 5 | 0.667 | 12 | 0.353 | 0.235 |
 | 72 | Oregon State | Pac-12 | 10 | 0.250 | 2 | 0.875 | 0.219 |
 | 73 | App State | Sun Belt | 9 | 0.333 | 6 | 0.643 | 0.214 |
-| 74 | UAB | American | 7 | 0.500 | 9 | 0.429 | 0.214 |
+| 74 | Tulane | American | 7 | 0.500 | 9 | 0.429 | 0.214 |
 | 75 | Colorado | Big 12 | 3 | 0.833 | 13 | 0.250 | 0.208 |
 | 76 | Michigan | Big Ten | 4 | 0.750 | 14 | 0.278 | 0.208 |
 | 77 | Nevada | Mountain West | 8 | 0.417 | 6 | 0.500 | 0.208 |
@@ -601,7 +601,7 @@ Each team's own strength value — the weight SOR then applies to whoever plays 
 | 79 | Marshall | Sun Belt | 9 | 0.333 | 7 | 0.571 | 0.190 |
 | 80 | Arkansas | SEC | 1 | 1.000 | 14 | 0.188 | 0.188 |
 | 81 | Texas State | Pac-12 | 10 | 0.250 | 3 | 0.750 | 0.188 |
-| 82 | Tulane | American | 7 | 0.500 | 10 | 0.357 | 0.179 |
+| 82 | Navy | American | 7 | 0.500 | 10 | 0.357 | 0.179 |
 | 83 | Arkansas State | Sun Belt | 9 | 0.333 | 8 | 0.500 | 0.167 |
 | 84 | San José State | Mountain West | 8 | 0.417 | 7 | 0.400 | 0.167 |
 | 85 | Maryland | Big Ten | 4 | 0.750 | 15 | 0.222 | 0.167 |
@@ -668,12 +668,12 @@ Each team's own strength value — the weight SOR then applies to whoever plays 
 | Field | Value |
 |:---|:---|
 | Season | 2026 |
-| Release | Week 14 |
+| Release | Week 15 |
 | Teams that have played | 100% |
 | In-season gate | passed (90% threshold) |
-| Source file | `data_exports/spi_rankings_2026_w14.csv` |
-| Conference file | `data_exports/conference_rankings_2026_w14.csv` |
-| Generated | 2026-12-07 16:12 UTC |
+| Source file | `data_exports/spi_rankings_2026_w15.csv` |
+| Conference file | `data_exports/conference_rankings_2026_w15.csv` |
+| Generated | 2026-12-14 16:20 UTC |
 
 Regenerate with:
 

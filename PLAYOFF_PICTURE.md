@@ -1,6 +1,6 @@
-# 2026 College Football Playoff — The CFP by Our Rankings (Week 14)
+# 2026 College Football Playoff — The CFP by Our Rankings (Week 15)
 
-> Auto-generated 2026-12-07 16:12 UTC from the current SPI board (`spi_rankings_2026_w14.csv`).
+> Auto-generated 2026-12-14 16:20 UTC from the current SPI board (`spi_rankings_2026_w15.csv`).
 > Do not edit by hand — run `python generate_markdown_reports.py` instead.
 
 The 12-team College Football Playoff field **as the SPI rankings would set it**. The conference championships have been decided, so the champions here are final; the at-large bids and all seeding then follow this model's board. In other words: the bracket the Playoff would produce if it seeded strictly by these rankings — not the official Selection Committee bracket, which may differ.
@@ -9,15 +9,15 @@ The 12-team College Football Playoff field **as the SPI rankings would set it**.
 
 ## Field
 
-**First-round byes:** **(1) Georgia** · **(2) Utah** · **(3) Wake Forest** · **(4) Notre Dame**
+**First-round byes:** **(1) Georgia** · **(2) Utah** · **(3) Wake Forest** · **(4) Miami**
 
 | Seed | Team | SPI Rk | Record | SPI | How they're in |
 |---:|:---|---:|:---:|---:|:---|
 | 1 🅱️ | Georgia | 1 | 12-1 | 96.89 | SEC champ |
 | 2 🅱️ | Utah | 2 | 13-0 | 85.90 | Big 12 champ |
 | 3 🅱️ | Wake Forest | 3 | 12-1 | 74.01 | ACC champ |
-| 4 🅱️ | Notre Dame | 4 | 11-1 | 71.87 | at-large (indep. top-12 auto) |
-| 5 | Miami | 5 | 11-2 | 71.24 | at-large |
+| 4 🅱️ | Miami | 4 | 11-2 | 71.24 | at-large |
+| 5 | Notre Dame | 5 | 11-1 | 70.85 | at-large (indep. top-12 auto) |
 | 6 | Texas | 6 | 10-3 | 52.89 | at-large |
 | 7 | BYU | 7 | 10-2 | 52.34 | at-large |
 | 8 | Indiana | 8 | 11-2 | 42.45 | Big Ten champ |
@@ -37,7 +37,7 @@ Seeds 1-4 are byed into the quarterfinals. Seeds 5-12 meet in the first round at
 
   (1) Georgia         ─────────┐
                                 ├── SF1 ──┐
-  (4) Notre Dame      ─────────┘          │
+  (4) Miami           ─────────┘          │
                                            ├── CFP TITLE
   (2) Utah            ─────────┐          │
                                 ├── SF2 ──┘
@@ -45,7 +45,7 @@ Seeds 1-4 are byed into the quarterfinals. Seeds 5-12 meet in the first round at
 
   FIRST ROUND (higher seed hosts)   →   winner advances to face
     (8) Indiana          vs (9) Texas Tech       →  (1) Georgia
-    (5) Miami            vs (12) New Mexico      →  (4) Notre Dame
+    (5) Notre Dame       vs (12) New Mexico      →  (4) Miami
     (7) BYU              vs (10) Alabama         →  (2) Utah
     (6) Texas            vs (11) Tennessee       →  (3) Wake Forest
 ```
@@ -58,20 +58,20 @@ Champions decided on the field (✅). Any conference still showing *set*/*proj.*
 |:---|:---|:---|:---:|
 | SEC | Georgia (#1) | #1 Georgia def. #6 Texas | ✅ final |
 | Big 12 | Utah (#2) | #2 Utah def. #9 Texas Tech | ✅ final |
-| ACC | Wake Forest (#3) | #3 Wake Forest def. #5 Miami | ✅ final |
+| ACC | Wake Forest (#3) | #3 Wake Forest def. #4 Miami | ✅ final |
 | Big Ten | Indiana (#8) | #8 Indiana def. #24 UCLA | ✅ final |
-| Mountain West | New Mexico (#14) | #14 New Mexico def. #40 North Dakota State | ✅ final |
+| Mountain West | New Mexico (#14) | #14 New Mexico def. #41 North Dakota State | ✅ final |
 | American | UTSA (#23) | #23 UTSA def. #49 North Texas | ✅ final |
 | Pac-12 | Boise State (#26) | #26 Boise State def. #112 San Diego State | ✅ final |
-| Mid-American | Toledo (#37) | #37 Toledo def. #79 Buffalo | ✅ final |
-| Sun Belt | Georgia Southern (#39) | #39 Georgia Southern def. #41 Louisiana Tech | ✅ final |
+| Mid-American | Toledo (#37) | #37 Toledo def. #78 Buffalo | ✅ final |
+| Sun Belt | Georgia Southern (#40) | #40 Georgia Southern def. #39 Louisiana Tech | ✅ final |
 | Conference USA | Jacksonville State (#59) | #59 Jacksonville State def. #31 Liberty | ✅ final |
 
 ## Automatic Bids
 
 - **Power Four champions:** Georgia (SEC), Indiana (Big Ten), Utah (Big 12), Wake Forest (ACC)
 - **Group of Six auto-bid:** New Mexico (#14) — the highest-ranked Group-of-Six champion.
-- **Notre Dame:** in at #4 — an independent, awarded an auto-bid whenever it lands in the top 12.
+- **Notre Dame:** in at #5 — an independent, awarded an auto-bid whenever it lands in the top 12.
 
 ## First Four Out
 

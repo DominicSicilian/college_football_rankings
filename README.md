@@ -17,8 +17,8 @@ download, no local setup needed.
 
 <!-- BEGIN:TOP25 -->
 
-**2026 SPI Top 25 — Week 14**  
-_Updated 2026-12-07 16:12 UTC • [Full rankings](RANKINGS.md) • [Season predictions](PREDICTIONS.md)_
+**2026 SPI Top 25 — Week 15**  
+_Updated 2026-12-14 16:20 UTC • [Full rankings](RANKINGS.md) • [Season predictions](PREDICTIONS.md)_
 
 
 | # | Team | Conf | Record | SPI | Nature | SOR |
@@ -26,8 +26,8 @@ _Updated 2026-12-07 16:12 UTC • [Full rankings](RANKINGS.md) • [Season predi
 | 1 | **Georgia** | SEC | 12-1 | 96.89 | 1.000 | 0.952 |
 | 2 | **Utah** | Big 12 | 13-0 | 85.90 | 0.597 | 1.000 |
 | 3 | **Wake Forest** | ACC | 12-1 | 74.01 | 0.895 | 0.657 |
-| 4 | **Notre Dame** | Notre Dame | 11-1 | 71.87 | 0.810 | 0.669 |
-| 5 | **Miami** | ACC | 11-2 | 71.24 | 0.766 | 0.684 |
+| 4 | **Miami** | ACC | 11-2 | 71.24 | 0.766 | 0.684 |
+| 5 | **Notre Dame** | Notre Dame | 11-1 | 70.85 | 0.810 | 0.654 |
 | 6 | **Texas** | SEC | 10-3 | 52.89 | -0.000 | 0.814 |
 | 7 | **BYU** | Big 12 | 10-2 | 52.34 | 0.283 | 0.653 |
 | 8 | **Indiana** | Big Ten | 11-2 | 42.45 | 0.363 | 0.457 |
